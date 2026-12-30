@@ -55,10 +55,11 @@
     </section>
     <section class="wrap tl-grid" id="escenarios" aria-labelledby="tl-compare">
       <div>
-        <p class="meta">Tres escenarios precalculados</p>
+        <p class="meta">Capacidad del depósito · Tasa fija del 10 %</p>
         <h2 id="tl-compare">¿Cuándo cambia la ruta?</h2>
         <p>Los dos acopios tienen la misma ley, pero responden de forma distinta al procesamiento. Para tratar 100.000 t por semana, la planta dispone de 34.000 m³ de agua fresca. Reservar el acceso directo a la obra ocupa 2.500 m³ del depósito.</p>
-        <p>Cambia la capacidad y observa qué plan queda primero. El modelo resta del margen semanal el costo adicional de trasladar la cobertura en dos etapas, actualizado a una tasa real anual del 10 %.</p>
+        <p>Elige una capacidad para comparar los tres escenarios precalculados. El modelo resta del margen semanal de planta el valor presente del costo de cierre que depende de la ruta.</p>
+        <a class="tl-jump" href="#tasa">Ver qué cambia con la tasa <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
       </div>
       <fieldset>
         <legend>Capacidad bruta del depósito (m³)</legend>
@@ -80,9 +81,34 @@
         </div>
       </fieldset>
     </section>
+    <section class="tl-rates" id="tasa" aria-labelledby="tl-rate-title">
+      <div class="wrap tl-grid">
+        <div>
+          <p class="meta">Tasa de descuento real anual</p>
+          <h2 id="tl-rate-title">¿Por qué cambia la mezcla si el depósito sigue igual?</h2>
+          <p>Con 68.000 m³ de capacidad y 34.000 m³ de agua fresca, los mismos 28 planes son viables. Al 10 %, conviene el acceso directo con 55 % del acopio A.</p>
+          <p>Con remanejo, la cobertura se traslada otra vez en el tercer año. Al 16 %, ese pago futuro pesa menos en el valor de hoy. Gana la mezcla con 75 % de A y remanejo por <strong>US$&nbsp;144,42</strong>.</p>
+        </div>
+        <div class="tl-comparison">
+          <table aria-describedby="tl-base">
+            <caption>Valor adicional frente al plan base (US$)</caption>
+            <thead><tr><th scope="col">Plan</th>
+              <th scope="col">10 %</th><th scope="col">16 %</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">55 % de A<span>Acceso directo</span></th>
+                <td class="tl-best">71.027,70<span>Mejor plan</span></td><td>64.388,27</td></tr>
+              <tr><th scope="row">75 % de A<span>Remanejo</span></th>
+                <td>64.532,69</td><td class="tl-best">64.532,69<span>Mejor plan</span></td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row">Ventaja</th><td>6.495,01</td><td>144,42</td></tr></tfoot>
+          </table>
+          <p id="tl-base">La base usa 40 % de A con remanejo y se valora a cada tasa. Los importes simulan una semana de planta y una sola obra de cierre.</p>
+        </div>
+      </div>
+    </section>
     <section class="tl-chart">
       <div class="wrap">
-        <p class="meta">Escenario inicial · 68.000 m³</p>
+        <p class="meta">Escenario inicial · 68.000 m³ · Tasa del 10 %</p>
         <h2>Los 42 planes de la semana</h2>
         <figure>
           <a href="recursos/productos/tailingslab-planes.png" target="_blank" rel="noopener">

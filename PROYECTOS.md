@@ -74,7 +74,7 @@ La plantilla pública organiza el trabajo, las pruebas y la documentación. Los 
 
 Desarrollé un simulador que combina 21 mezclas de dos acopios con dos rutas para transportar el material de cobertura. Evalúa 42 planes semanales y descarta los que exceden el límite de agua fresca o la capacidad del depósito de relaves.
 
-En el escenario inicial, 28 planes cumplen ambos límites. Para elegir entre ellos, el simulador resta del margen semanal de la planta el costo de cierre que cambia según la ruta, expresado a valor presente.
+Con 68.000 m³ de capacidad, 28 planes cumplen ambos límites. Al subir la tasa de descuento real del 10 % al 16 %, cambia el plan de mayor valor. La mezcla pasa de 55 % de A con acceso directo a 75 % de A con remanejo.
 
 `JavaScript` · `Canvas 2D` · `SVG` · `HTML` · `CSS` · `CSV` · `JSON`
 

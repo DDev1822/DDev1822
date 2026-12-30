@@ -97,6 +97,21 @@ class SiteTests(unittest.TestCase):
                 self.assertIn(f'for="cap-{capacity}"', page)
                 self.assertIn(f'id="plan-{capacity}"', page)
 
+    def test_tailingslab_rates(self):
+        # Simulated changes versus the same 40% A reference at each rate, in USD.
+        for folder, expected in [
+            (DOCS, ["71.027,70", "64.388,27", "64.532,69", "64.532,69", "6.495,01", "144,42"]),
+            (DOCS/"en", ["71,027.70", "64,388.27", "64,532.69", "64,532.69", "6,495.01", "144.42"]),
+        ]:
+            page = (folder / "tailingslab.html").read_text(encoding="utf8")
+            self.assertEqual(page.count('id="tasa"'), 1)
+            self.assertIn('href="#tasa"', page)
+            table = page.split('id="tasa"', 1)[1].split("<table ", 1)[1].split("</table>", 1)[0]
+            self.assertEqual(re.findall(r'\d[\d.,]*[.,]\d{2}(?=<)', table), expected)
+            self.assertEqual(table.count('class="tl-best"'), 2)
+            rates = page.split('id="tasa"', 1)[1].split("</section>", 1)[0]
+            self.assertEqual(re.findall(r"<strong>(.*?)</strong>", rates), ["US$&nbsp;" + expected[-1]])
+
     def test_readme_links(self):
         for md in ROOT.glob("*.md"):
             for link in re.findall(r"\]\(([^)]+)\)", md.read_text(encoding="utf8")):

@@ -1,4 +1,5 @@
-"""Ficha pública del piloto. Los tres escenarios son resultados precalculados."""
+"""Ficha pública del piloto con resultados sintéticos precalculados."""
+from decimal import Decimal
 from html import escape as h
 
 
@@ -8,6 +9,17 @@ def overview(project, lang, static, icon):
 
     def num(n):
         return f"{n:,}".replace(",", tr(".", ","))
+
+    # Diferencias en USD del piloto a 68.000 m³. Redondear después de comparar.
+    direct_10 = Decimal("71027.695372")
+    direct_16 = Decimal("64388.267730")
+    rehandling = Decimal("64532.688744")
+    lead_10 = direct_10 - rehandling
+    lead_16 = rehandling - direct_16
+
+    def usd(amount):
+        formatted = f"{amount:,.2f}"
+        return tr(formatted.translate(str.maketrans(",.", ".,")), formatted)
 
     name, topic, question, description, _, state = map(h, project[lang])
 
@@ -71,10 +83,11 @@ def overview(project, lang, static, icon):
     </section>
     <section class="wrap tl-grid" id="escenarios" aria-labelledby="tl-compare">
       <div>
-        <p class="meta">{tr("Tres escenarios precalculados", "Three precomputed scenarios")}</p>
+        <p class="meta">{tr("Capacidad del depósito · Tasa fija del 10 %", "Storage capacity · Fixed rate of 10%")}</p>
         <h2 id="tl-compare">{tr("¿Cuándo cambia la ruta?", "When does the route change?")}</h2>
         <p>{tr("Los dos acopios tienen la misma ley, pero responden de forma distinta al procesamiento. Para tratar 100.000 t por semana, la planta dispone de 34.000 m³ de agua fresca. Reservar el acceso directo a la obra ocupa 2.500 m³ del depósito.", "The two stockpiles have the same grade but respond differently to processing. The plant has 34,000 m³ of fresh water to treat 100,000 tonnes each week. Direct access to the closure site takes up 2,500 m³ of storage.")}</p>
-        <p>{tr("Cambia la capacidad y observa qué plan queda primero. El modelo resta del margen semanal el costo adicional de trasladar la cobertura en dos etapas, actualizado a una tasa real anual del 10 %.", "Change the storage capacity to see which plan ranks first. The model subtracts the extra cost of moving cover material twice from the weekly plant margin, discounting that cost at a real annual rate of 10%.")}</p>
+        <p>{tr("Elige una capacidad para comparar los tres escenarios precalculados. El modelo resta del margen semanal de planta el valor presente del costo de cierre que depende de la ruta.", "Choose a capacity to explore three precomputed scenarios. The model subtracts the present value of the route-dependent closure cost from the weekly plant margin.")}</p>
+        <a class="tl-jump" href="#tasa">{tr("Ver qué cambia con la tasa", "See how the rate affects the result")} {icon('down')}</a>
       </div>
       <fieldset>
         <legend>{tr("Capacidad bruta del depósito (m³)", "Gross storage capacity (m³)")}</legend>
@@ -84,9 +97,34 @@ def overview(project, lang, static, icon):
         </div>
       </fieldset>
     </section>
+    <section class="tl-rates" id="tasa" aria-labelledby="tl-rate-title">
+      <div class="wrap tl-grid">
+        <div>
+          <p class="meta">{tr("Tasa de descuento real anual", "Real annual discount rate")}</p>
+          <h2 id="tl-rate-title">{tr("¿Por qué cambia la mezcla si el depósito sigue igual?", "Why does the blend change if storage stays the same?")}</h2>
+          <p>{tr("Con 68.000 m³ de capacidad y 34.000 m³ de agua fresca, los mismos 28 planes son viables. Al 10 %, conviene el acceso directo con 55 % del acopio A.", "With 68,000 m³ of storage and 34,000 m³ of fresh water, the same 28 plans remain feasible. At 10%, the best plan reserves direct access and uses 55% from stockpile A.")}</p>
+          <p>{tr("Con remanejo, la cobertura se traslada otra vez en el tercer año. Al 16 %, ese pago futuro pesa menos en el valor de hoy. Gana la mezcla con 75 % de A y remanejo por", "Rehandling means moving the cover material again in year three. At 16%, that future cost has a lower present value. The 75% A blend with rehandling takes the lead by")} <strong>US$&nbsp;{usd(lead_16)}</strong>.</p>
+        </div>
+        <div class="tl-comparison">
+          <table aria-describedby="tl-base">
+            <caption>{tr("Valor adicional frente al plan base (US$)", "Value above the baseline plan (US$)")}</caption>
+            <thead><tr><th scope="col">Plan</th>
+              <th scope="col">{tr("10 %", "10%")}</th><th scope="col">{tr("16 %", "16%")}</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">{tr("55 % de A", "55% A")}<span>{tr("Acceso directo", "Direct access")}</span></th>
+                <td class="tl-best">{usd(direct_10)}<span>{tr("Mejor plan", "Best plan")}</span></td><td>{usd(direct_16)}</td></tr>
+              <tr><th scope="row">{tr("75 % de A", "75% A")}<span>{tr("Remanejo", "Rehandling")}</span></th>
+                <td>{usd(rehandling)}</td><td class="tl-best">{usd(rehandling)}<span>{tr("Mejor plan", "Best plan")}</span></td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row">{tr("Ventaja", "Lead")}</th><td>{usd(lead_10)}</td><td>{usd(lead_16)}</td></tr></tfoot>
+          </table>
+          <p id="tl-base">{tr("La base usa 40 % de A con remanejo y se valora a cada tasa. Los importes simulan una semana de planta y una sola obra de cierre.", "The baseline uses 40% A with rehandling and is valued at each rate. Figures simulate one week of plant operations and a single closure project.")}</p>
+        </div>
+      </div>
+    </section>
     <section class="tl-chart">
       <div class="wrap">
-        <p class="meta">{tr("Escenario inicial · 68.000 m³", "Initial scenario · 68,000 m³")}</p>
+        <p class="meta">{tr("Escenario inicial · 68.000 m³ · Tasa del 10 %", "Initial scenario · 68,000 m³ · 10% rate")}</p>
         <h2>{tr("Los 42 planes de la semana", "All 42 weekly plans")}</h2>
         {chart}
         <div class="tl-stack">

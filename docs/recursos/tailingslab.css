@@ -45,6 +45,23 @@ legend{float:left;font-weight:650;margin-bottom:.85rem;padding:0;line-height:1.3
 .tl-results h3{font-size:1.35rem;line-height:1.25;letter-spacing:-.03em;margin:.4em 0}
 .tl-results h3 span{display:block}
 .tl-results h3+p{font-size:.95rem;color:#344f55}
+.tl-jump{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;margin-top:.6rem;font-weight:650;color:var(--aqua)}
+.tl-jump:hover{text-decoration:underline;text-underline-offset:.22em}
+.tl-rates{background:linear-gradient(115deg,#081f30,#0a4246);color:#eef9f8}
+.tl-rates .meta{color:#8be9da}
+.tl-rates strong{color:#ffb982}
+.tl-comparison{background:white;color:var(--ink);border-radius:1rem;padding:clamp(1.2rem,2.5vw,2.5rem)}
+.tl-comparison table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:right}
+.tl-comparison caption{text-align:left;font-size:1.15rem;letter-spacing:-.025em;font-weight:660;line-height:1.3;padding-bottom:.7rem}
+.tl-comparison th,.tl-comparison td{padding:.78rem .58rem}
+.tl-comparison th:first-child{text-align:left;padding-left:0}
+.tl-comparison thead{color:var(--muted);font-size:.9em}
+.tl-comparison tbody tr{border-top:1px solid var(--line)}
+.tl-comparison span{display:block;font-size:.85em;line-height:1.3}
+.tl-comparison th span{font-weight:480;color:var(--muted)}
+.tl-best{background:#ddf6eb;color:#00564e;font-weight:700}
+.tl-comparison tfoot{border-top:2px solid var(--aqua);font-weight:700}
+#tl-base{font-size:.85rem;line-height:1.5;color:var(--muted);margin-top:.4rem}
 .tl-chart{background:white}
 .tl-stack{justify-content:space-between;border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.75rem}
 .tl-stack h3{margin-bottom:.8rem;font-size:1.05rem;letter-spacing:-.02em}
@@ -55,6 +72,10 @@ legend{float:left;font-weight:650;margin-bottom:.85rem;padding:0;line-height:1.3
  .tl-actions{margin-top:1.25rem}
 }
 @media(max-width:520px){
+ .tl-comparison{padding:1rem}
+ .tl-comparison table{font-size:clamp(.8rem,3.85vw,1rem)}
+ .tl-comparison th,.tl-comparison td{padding:.7rem .32rem}
+ .tl-comparison caption{font-size:1rem}
  .inside nav .icon{display:none}
  .tl-options{gap:.35rem}
  .tl-options label{font-size:.89rem}
@@ -64,12 +85,18 @@ legend{float:left;font-weight:650;margin-bottom:.85rem;padding:0;line-height:1.3
  .tl-actions span{text-align:center}
 }
 @media(max-width:365px){
+ .tl-comparison{padding:.75rem}
+ .tl-comparison table{font-size:clamp(.72rem,3.8vw,.85rem)}
+ .tl-comparison th,.tl-comparison td{padding:.6rem .16rem}
  .inside .brand-handle{display:none}
  .tl-intro h1{font-size:10.65vw}
  fieldset{padding:.75rem}
  .tl-options label{font-size:.79rem}
 }
 @media print{
+ .tl-rates,.tl-rates .meta,.tl-rates strong{color:var(--ink);background:white}
+ .tl-comparison{break-inside:avoid}
+ .tl-jump{display:none}
  .tl-intro,.tl-intro .meta,.tl-intro h2+p,.tl-intro figcaption,.tl-actions span{color:var(--ink);background:white}
  .tl-actions .primary,figure a>span{display:none}
  fieldset,figure{break-inside:avoid}

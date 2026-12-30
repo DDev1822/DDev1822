@@ -30,7 +30,7 @@ La barra permanece visible al desplazarse. El símbolo de DrillStone y **DS Deep
 
 Los [14 proyectos](docs/index.html?proyectos=todos#proyectos) incluyen dos vistas cada uno. Elige una y pulsa **Ampliar** para abrir el original. Las pantallas verticales mantienen sus proporciones. Con JavaScript desactivado, las [fichas estáticas](docs/casos.html) muestran ambas vistas.
 
-La ficha de [DS TailingsLab](docs/tailingslab.html) y su [versión en inglés](docs/en/tailingslab.html) comparan tres escenarios precalculados del piloto con datos sintéticos. El selector funciona sin JavaScript. Los importes de la captura son simulados.
+La ficha de [DS TailingsLab](docs/tailingslab.html) y su [versión en inglés](docs/en/tailingslab.html) comparan tres capacidades con una tasa del 10 %. La [comparación de tasas](docs/tailingslab.html#tasa) fija la capacidad en 68.000 m³ y el agua en 34.000 m³. Para cada tasa se compara el mejor plan viable de cada ruta con la misma mezcla base del 40 % de A con remanejo. Los importes son sintéticos, consideran una sola obra y se redondean al final. Ambas comparaciones funcionan sin JavaScript.
 
 Antes de reemplazar una captura, comprueba que no exponga datos de alumnos, cuentas privadas o rutas locales. Las descripciones en ambos idiomas deben distinguir entre una demostración, un modelo conceptual y un resultado de campo.
 
