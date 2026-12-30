@@ -4,7 +4,7 @@ from generar import projects,tools,save,root,gh,fullname,orcid,li
 from formacion import training, pdf, issued
 import os
 
-link_pages = os.getenv("PAGES_VERIFICADA","") == "1"
+link_pages = os.getenv("PAGES_VERIFICADA","1") == "1"
 
 def profile(lang):
     es = lang=="es"

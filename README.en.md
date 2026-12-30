@@ -1,6 +1,6 @@
 ![Danny Valderrama · Mining, software and teaching](docs/recursos/cover.png)
 
-[Explore the projects](PROJECTS.md) · [CV in Spanish · PDF](docs/cv/Danny-Valderrama.pdf) · [LinkedIn](https://www.linkedin.com/in/ingdannyvalderrama) · [ORCID](https://orcid.org/0000-0002-6810-8910) · [Español](README.md)
+[Open interactive portfolio](https://ddev1822.github.io/DDev1822/en/) · [Explore the projects](PROJECTS.md) · [CV in Spanish · PDF](docs/cv/Danny-Valderrama.pdf) · [LinkedIn](https://www.linkedin.com/in/ingdannyvalderrama) · [ORCID](https://orcid.org/0000-0002-6810-8910) · [Español](README.md)
 
 I’m **Danny Daniel Valderrama Gutiérrez**, a mining engineer and university lecturer in Cajamarca, Peru. I build **full-stack** applications and **Python and AI** models to compare mine plans and check exploration data. I earned a master’s degree in Mining Regulation, Management and Economics from PUCP.
 

@@ -1,4 +1,10 @@
-# Desarrollo local
+# Portafolio de Danny Valderrama
+
+[Ver el sitio en español](https://ddev1822.github.io/DDev1822/) · [Open in English](https://ddev1822.github.io/DDev1822/en/) · [Perfil de GitHub](https://github.com/DDev1822)
+
+GitHub Pages publica la carpeta `docs` de la rama `main` de este repositorio. El generador `perfil.py` enlaza la web desde el perfil y el catálogo en ambos idiomas. Para preparar una copia sin ese enlace puedes usar la variable de entorno `PAGES_VERIFICADA=0`.
+
+## Desarrollo local
 
 El perfil de GitHub se lee en [español](README.md) y [English](README.en.md). La web estática está en `docs`. No necesita un servidor de aplicaciones ni servicios de terceros.
 

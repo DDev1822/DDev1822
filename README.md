@@ -1,6 +1,6 @@
 ![Danny Valderrama · Minería, software y docencia](docs/recursos/portada.png)
 
-[Explorar los proyectos](PROYECTOS.md) · [CV en PDF](docs/cv/Danny-Valderrama.pdf) · [LinkedIn](https://www.linkedin.com/in/ingdannyvalderrama) · [ORCID](https://orcid.org/0000-0002-6810-8910) · [English](README.en.md)
+[Abrir portafolio interactivo](https://ddev1822.github.io/DDev1822/) · [Explorar los proyectos](PROYECTOS.md) · [CV en PDF](docs/cv/Danny-Valderrama.pdf) · [LinkedIn](https://www.linkedin.com/in/ingdannyvalderrama) · [ORCID](https://orcid.org/0000-0002-6810-8910) · [English](README.en.md)
 
 Soy **Danny Daniel Valderrama Gutiérrez**, ingeniero de minas y docente universitario en Cajamarca, Perú. Desarrollo aplicaciones **full-stack** y modelos con **Python e IA** para comparar planes de minado y revisar datos de exploración. Soy magíster en Regulación, Gestión y Economía Minera por la PUCP.
 

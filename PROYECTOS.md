@@ -1,6 +1,6 @@
 # Proyectos y herramientas
 
-[Volver al perfil](README.md)
+[Abrir portafolio interactivo](https://ddev1822.github.io/DDev1822/) · [Volver al perfil](README.md)
 
 Esta selección reúne proyectos de minería, educación, cartografía y audio. En los desarrollos de acceso restringido describo mi aporte y las herramientas utilizadas. Los enlaces de código llevan a recursos públicos.
 
