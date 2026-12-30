@@ -623,6 +623,7 @@ dialog .gallery .screen .cover{max-height:38vh;max-height:38dvh}
 }
 @media print{.gallery{display:none}}
 /* Preserve chart axes and the original aspect ratio of mobile screens. */
+[data-dialog="tailingslab"] .preview{object-position:center 42%}
 [data-dialog="flujo"] .preview{object-fit:contain;object-position:center;background:white}
 [data-dialog="matrix"] .preview{object-position:center 73%}
 [data-dialog="champsme"] .preview{object-position:center;transform:scale(1.18)}

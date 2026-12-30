@@ -28,7 +28,9 @@ Los archivos HTML y Markdown ya están generados. Los textos de la biografía y 
 
 La barra permanece visible al desplazarse. El símbolo de DrillStone y **DS DeepDev (DDev1822)** llevan al inicio. La plantilla común de `generar.py` coloca el identificador debajo del nombre hasta 550 px y entre 811 y 1159 px. Así deja sitio a los enlaces cuando aparece la navegación horizontal. En pantallas pequeñas, el botón de menú despliega los enlaces y Escape vuelve al botón. Cada sección conserva espacio para la barra cuando se abre mediante un enlace directo.
 
-Los [13 proyectos](docs/index.html?proyectos=todos#proyectos) incluyen dos vistas cada uno. Elige una y pulsa **Ampliar** para abrir el original. Las pantallas verticales mantienen sus proporciones. Con JavaScript desactivado, las [fichas estáticas](docs/casos.html) muestran ambas vistas.
+Los [14 proyectos](docs/index.html?proyectos=todos#proyectos) incluyen dos vistas cada uno. Elige una y pulsa **Ampliar** para abrir el original. Las pantallas verticales mantienen sus proporciones. Con JavaScript desactivado, las [fichas estáticas](docs/casos.html) muestran ambas vistas.
+
+La ficha de [DS TailingsLab](docs/tailingslab.html) y su [versión en inglés](docs/en/tailingslab.html) comparan tres escenarios precalculados del piloto con datos sintéticos. El selector funciona sin JavaScript. Los importes de la captura son simulados.
 
 Antes de reemplazar una captura, comprueba que no exponga datos de alumnos, cuentas privadas o rutas locales. Las descripciones en ambos idiomas deben distinguir entre una demostración, un modelo conceptual y un resultado de campo.
 
@@ -62,7 +64,7 @@ El conjunto tiene 24 × 20 coordenadas y emplea porcentajes de cobre. Los datos 
 
 ## Recursos
 
-El sitio utiliza la familia Inter con [licencia SIL Open Font License](docs/recursos/Inter-LICENSE.txt). Las 26 imágenes de producto se muestran completas en las fichas. Las ilustraciones SVG se conservan como respaldo. Los signos de DrillStone y DrillStone RoadLab identifican los proyectos de la marca.
+El sitio utiliza la familia Inter con [licencia SIL Open Font License](docs/recursos/Inter-LICENSE.txt). Las 28 imágenes de producto se muestran completas en las fichas. Las ilustraciones SVG se conservan como respaldo. Los signos de DrillStone y DrillStone RoadLab identifican los proyectos de la marca.
 
 ## Perfil académico y fondos
 

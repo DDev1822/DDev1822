@@ -1,0 +1,76 @@
+/* Loaded only on the bilingual DS TailingsLab project page. */
+.inside main{background:#f2f8f6}
+.inside main::before{display:none}
+main section{padding-block:clamp(2rem,4.5vw,5rem)}
+.tl-grid{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:clamp(2rem,5vw,6rem)}
+.tl-grid>*{min-width:0}
+.tl-grid p{max-width:60ch}
+.tl-grid p+p{margin-top:1em}
+main h2{font-size:clamp(1.75rem,3.1vw,3rem);margin:.4em 0 .7em}
+main .meta{font-size:.8rem;letter-spacing:.07em;font-weight:600;color:var(--aqua)}
+.tl-intro{background:radial-gradient(ellipse at 95% 5%,#955431 0,transparent 38%),linear-gradient(116deg,#081e30,#0b4045 70%,#146362);color:white}
+.tl-intro .meta{color:#86ead8}
+.tl-intro h1{font-size:clamp(2.1rem,5.3vw,5.4rem);letter-spacing:-.065em;margin:.25em 0 .42em}
+.tl-intro h1 span{color:#ffa363}
+.tl-intro h2{font-size:clamp(1.28rem,1.8vw,1.85rem);line-height:1.23;letter-spacing:-.028em}
+.tl-intro h2+p{color:#deeeed;line-height:1.65}
+.tl-actions,.tl-stack{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.4rem;margin-top:1.75rem}
+.tl-actions span{color:#b0e8df;font-size:.875rem;flex:1 1 11rem}
+.tl-actions .primary{background:#ffa465;color:#092334;border:0}
+.tl-actions .primary:hover{background:#ffc08b}
+.tl-intro :focus-visible{outline-color:#fff}
+figure{margin:0}
+figure a{display:block;position:relative;border-radius:1rem;box-shadow:0 .9rem 2rem #031b2a24}
+figure img{width:100%;height:auto;border-radius:inherit}
+figure a>span{position:absolute;top:calc(100% + .85rem);right:0;display:flex;align-items:center;gap:.35rem;color:white;background:#082830ed;padding:.45rem .75rem;border-radius:.5rem;font-size:.85rem;font-weight:600;box-shadow:0 1px 4px #06242333}
+figure a:hover>span{background:var(--aqua)}
+figcaption{margin-top:.85rem;padding:.25rem 7rem 0 0;min-height:2.35rem;font-size:.85rem;color:var(--muted)}
+.tl-intro figcaption{color:#c1e6e3}
+.tl-intro figure a>span{background:#e6f9f4;color:var(--ink)}
+.tl-intro figure a:hover>span{background:#a9f0de}
+fieldset{min-inline-size:0;margin:0;border:1px solid #c6dcd5;padding:clamp(1rem,2.5vw,2.5rem);border-radius:1rem;background:white;box-shadow:0 .65rem 1.75rem #032b3210}
+legend{float:left;font-weight:650;margin-bottom:.85rem;padding:0;line-height:1.35}
+.tl-options{clear:both;display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.tl-options label{cursor:pointer;display:grid;place-items:center;min-height:2.9rem;font-size:1rem;font-weight:620;border:1px solid #8ab2af;border-radius:.5rem;color:#005c56;font-variant-numeric:tabular-nums}
+.tl-options label:hover{background:#e0f5ef}
+.tl-options input:checked+label{background:#075b58;color:white;border-color:#075b58}
+.tl-options input:focus-visible+label{outline:3px solid #bf4c15;outline-offset:3px}
+.tl-results{grid-column:1/-1;margin-top:1rem}
+.tl-results>div{display:none}
+#cap-68000:checked~.tl-results #plan-68000,
+#cap-66000:checked~.tl-results #plan-66000,
+#cap-58000:checked~.tl-results #plan-58000{display:block}
+.tl-count{color:var(--aqua);font:600 .84rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.04em}
+#plan-58000 .tl-count{color:#a5400f}
+.tl-results h3{font-size:1.35rem;line-height:1.25;letter-spacing:-.03em;margin:.4em 0}
+.tl-results h3 span{display:block}
+.tl-results h3+p{font-size:.95rem;color:#344f55}
+.tl-chart{background:white}
+.tl-stack{justify-content:space-between;border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.75rem}
+.tl-stack h3{margin-bottom:.8rem;font-size:1.05rem;letter-spacing:-.02em}
+.tl-stack img{width:10rem;height:auto}
+@media(max-width:860px){
+ .tl-grid{grid-template-columns:100%;max-width:42rem}
+ .tl-intro h1{font-size:clamp(2.15rem,10vw,4.2rem)}
+ .tl-actions{margin-top:1.25rem}
+}
+@media(max-width:520px){
+ .inside nav .icon{display:none}
+ .tl-options{gap:.35rem}
+ .tl-options label{font-size:.89rem}
+ figure a>span{font-size:.78rem;padding:.34rem .48rem;right:0}
+ figcaption{padding-right:5.75rem}
+ .tl-actions .primary{width:100%}
+ .tl-actions span{text-align:center}
+}
+@media(max-width:365px){
+ .inside .brand-handle{display:none}
+ .tl-intro h1{font-size:10.65vw}
+ fieldset{padding:.75rem}
+ .tl-options label{font-size:.79rem}
+}
+@media print{
+ .tl-intro,.tl-intro .meta,.tl-intro h2+p,.tl-intro figcaption,.tl-actions span{color:var(--ink);background:white}
+ .tl-actions .primary,figure a>span{display:none}
+ fieldset,figure{break-inside:avoid}
+}

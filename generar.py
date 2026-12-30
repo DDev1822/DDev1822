@@ -7,6 +7,7 @@ from decimal import Decimal
 import csv
 import json
 from formacion import awards_section, education_links, education_section, profile_section, pdf
+from tailingslab import overview
 
 root = Path(__file__).resolve().parent
 docs = root / "docs"
@@ -22,6 +23,7 @@ gh="https://github.com/DDev1822"
 li="https://www.linkedin.com/in/ingdannyvalderrama"
 orcid="https://orcid.org/0000-0002-6810-8910"
 fullname="Danny Daniel Valderrama Gutiérrez"
+site="https://ddev1822.github.io/DDev1822/"
 
 icons={
     "right":'M4 12h16m-6-6 6 6-6 6',
@@ -64,7 +66,7 @@ def generate(lang):
     title=tr("Danny Valderrama · Minería, software y docencia","Danny Valderrama · Mining, software and teaching")
     desc=tr("Portafolio y CV de Danny Daniel Valderrama Gutiérrez. Proyectos de minería, Python, desarrollo full-stack e IA, certificaciones y premios de docencia en la UPN.","Danny Daniel Valderrama Gutiérrez’s portfolio and CV. Mining, Python, full-stack development, AI, certifications and teaching awards at UPN.")
     cats={"all":tr("Todos","All"),"min":tr("Minería","Mining"),"edu":tr("Educación","Education"),"web":tr("Mapas y audio","Maps & audio")}
-    def header(sub=False):
+    def header(sub=False, alternate=""):
         prefix="index.html" if sub else ""
         nav=f"""<a href="#proyectos">{tr("Proyectos","Projects")}</a>
         <a href="#perfil">{tr("Perfil","About")}</a>
@@ -79,7 +81,10 @@ def generate(lang):
         altlang=tr("en","es")
         label=tr("Read in English","Leer en español")
         toggles=f'<a class="lang" lang="{altlang}" hreflang="{altlang}" aria-label="{label}" href="{switch}index.html" title="{label}">{altlang.upper()}</a>'
-        if sub:
+        if alternate:
+            nav=f'<a href="index.html#proyectos">{tr("Proyectos","Projects")} {icon("right")}</a>'
+            toggles=f'<a class="lang" lang="{altlang}" hreflang="{altlang}" aria-label="{label}" href="{switch}{alternate}" title="{label}">{altlang.upper()}</a>'
+        elif sub:
             nav=f'<a href="index.html">{tr("Volver al inicio","Back to home")} {icon("right")}</a>'
             toggles=""
         return f"""<header id="inicio"><div class="wrap bar">
@@ -89,7 +94,28 @@ def generate(lang):
         <a href="{gh}" class="gh">GitHub {icon("out")}</a>
         <button class="iconbtn burger" id="hamburguesa" aria-label="{tr('Menú','Menu')}" aria-controls="nav" aria-expanded="false" type="button">{icon("menu")}</button>
         </div></header>"""
-    def page(body,sub='',script=''):
+    def page(body,sub='',script='',feature=None):
+        summary=desc
+        extra=""
+        alternate=""
+        if feature:
+            name,topic,question,_,_,state=feature[lang]
+            summary=f"{state}. {question}"
+            alternate=feature["page"]
+            canonical=site+tr("","en/")+alternate
+            image=feature["screens"][0]
+            extra=f'''<link rel="stylesheet" href="{static}tailingslab.css">
+<link rel="canonical" href="{canonical}">
+<link rel="alternate" hreflang="es" href="{site}{alternate}">
+<link rel="alternate" hreflang="en" href="{site}en/{alternate}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{canonical}">
+<meta property="og:title" content="{h(name)} · {h(topic)}">
+<meta property="og:description" content="{h(summary)}">
+<meta property="og:image" content="{site}recursos/productos/{image['file']}">
+<meta property="og:image:alt" content="{h(image[lang][1])}">
+<meta property="og:image:width" content="{image['width']}">
+<meta property="og:image:height" content="{image['height']}">'''+"\n"
         return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -97,16 +123,16 @@ def generate(lang):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f7f7f1">
-<meta name="description" content="{desc}">
+<meta name="description" content="{h(summary)}">
 <meta name="author" content="{fullname}">
 <title>{(sub+' · ') if sub else ''}{title}</title>
 <link rel="icon" href="{static}simbolo.png">
 <link rel="stylesheet" href="{static}estilo.css">
 <noscript><style>.plot,.mix,.toolbar,.burger,#ayuda{{display:none!important}}.home nav{{display:flex;flex-wrap:wrap;position:static;box-shadow:none}}@media(max-width:810px){{:root{{--bar-h:154px}}.bar{{flex-wrap:wrap;height:auto;padding:12px 0}}.home nav{{order:5;flex-basis:100%;padding:0;gap:16px}}.home nav a{{font-size:14px;padding:4px 0}}}}</style></noscript>
-</head>
+{extra}</head>
 <body id="arriba" class="{'inside' if sub else 'home'}">
 <a class="skip" href="#contenido">{tr('Ir al contenido','Skip to content')}</a>
-{header(bool(sub))}
+{header(bool(sub),alternate)}
 <main id="contenido">{body}</main>
 <footer><div class="wrap"><span>© {fullname}</span><a href="#arriba">{tr("Volver arriba","Back to top")} {icon('up')}</a></div></footer>
 {script}
@@ -142,6 +168,8 @@ def generate(lang):
         k=p["key"]
         tool_list=''.join(f"<li>{h(i)}</li>" for i in tools(p,lang))
         links=''.join(f'<a class="secondary" href="{h(url)}">{tr(a,b)} {icon("out")}</a>' for a,b,url in p.get("links",[]))
+        if p.get("page"):
+            links+=f'<a class="primary" href="{p["page"]}">{tr("Comparar escenarios","Compare scenarios")} {icon("right")}</a>'
         brand=f'<img class="case-logo" src="{static}roadlab.png" alt="DrillStone RoadLab" width="164" height="61">' if p.get("brand") else ""
         return f"""<article class="story" id="{k}">
         {visual(p)}
@@ -159,12 +187,14 @@ def generate(lang):
         public=tr("Mapa público","Public map") if k=="observatorio" else tr("Plantilla pública","Public template") if k=="planmin" else ""
         chip=f'<span class="public">{public}</span>' if public else ""
         return f"""<article data-group="{p['group']}" data-search="{h(keywords)}" class="card">
-        <a href="{cases}#{k}" data-dialog="{k}" aria-label="{tr('Ver proyecto','View project')} · {h(name)}">
+        <a href="{p.get('page',cases+'#'+k)}" data-dialog="{k}" aria-label="{tr('Ver proyecto','View project')} · {h(name)}">
         <div class="illus">{visual(p,card=True)}</div>
         <div class="snippet"><div class="project-topic"><div class="meta">{h(topic)}</div>{chip}</div>
         <h3>{h(name)}{icon("out")}</h3>
         <p>{h(q)}</p><div class="tech">{h(' · '.join(tools(p,lang)[:3]))}</div></div></a></article>"""
     cases_text=tr("Proyectos y herramientas","Projects and tools")
+    pilot=next(p for p in projects if p["key"]=="tailingslab")
+    save(dest/pilot["page"], page(overview(pilot, lang, static, icon),pilot[lang][0],feature=pilot))
     save(dest/cases,page(f'<div class="narrow"><h1>{cases_text}</h1>'+''.join(project(p) for p in projects)+'</div>',cases_text))
     method=tr("Cómo funciona el modelo","How the model works")
     lab=f"""<article class="story explainer" id="metodo"><div class="case-body">

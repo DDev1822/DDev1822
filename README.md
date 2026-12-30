@@ -12,6 +12,7 @@ Soy **Danny Daniel Valderrama Gutiérrez**, ingeniero de minas y docente univers
 | GÉNESIS · DS LearnLab | Dirijo el desarrollo de un campus de formación minera. Probamos las evaluaciones localmente con datos simulados. | Python, JavaScript, SQLite |
 | [Observatorio minero](https://github.com/DDev1822/Conflictos_Mineros) | Publiqué un [mapa con doce casos](https://ddev1822.github.io/Conflictos_Mineros/) y sus fuentes documentales. | TypeScript, Next.js, React |
 | [PlanMinUPN](https://github.com/DDev1822/PlanMinUPN) | Guié a cinco equipos que programaron algoritmos de exploración. Obtuve el **2.º puesto en DOCENTEMENTE**. | Python, PyCharm, Git |
+| [DS TailingsLab](https://ddev1822.github.io/DDev1822/tailingslab.html) | Desarrollé un piloto que compara 42 planes de mezcla y cierre con límites de agua y espacio para relaves. Los datos son sintéticos. | JavaScript, Canvas 2D, SVG |
 | MFV–LUJO | Comparé ocho planes de extracción y comprobé su factibilidad bajo restricciones comunes. | Python, NumPy, pandas |
 
 **[Ver las herramientas y el alcance de cada proyecto →](PROYECTOS.md)**

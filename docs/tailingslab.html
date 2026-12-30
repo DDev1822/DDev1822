@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f7f7f1">
+<meta name="description" content="Piloto conceptual con datos sintéticos. ¿Qué mezcla de mineral deja espacio para la obra de cierre?">
+<meta name="author" content="Danny Daniel Valderrama Gutiérrez">
+<title>DS TailingsLab · Danny Valderrama · Minería, software y docencia</title>
+<link rel="icon" href="recursos/simbolo.png">
+<link rel="stylesheet" href="recursos/estilo.css">
+<noscript><style>.plot,.mix,.toolbar,.burger,#ayuda{display:none!important}.home nav{display:flex;flex-wrap:wrap;position:static;box-shadow:none}@media(max-width:810px){:root{--bar-h:154px}.bar{flex-wrap:wrap;height:auto;padding:12px 0}.home nav{order:5;flex-basis:100%;padding:0;gap:16px}.home nav a{font-size:14px;padding:4px 0}}</style></noscript>
+<link rel="stylesheet" href="recursos/tailingslab.css">
+<link rel="canonical" href="https://ddev1822.github.io/DDev1822/tailingslab.html">
+<link rel="alternate" hreflang="es" href="https://ddev1822.github.io/DDev1822/tailingslab.html">
+<link rel="alternate" hreflang="en" href="https://ddev1822.github.io/DDev1822/en/tailingslab.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ddev1822.github.io/DDev1822/tailingslab.html">
+<meta property="og:title" content="DS TailingsLab · Relaves y cierre de minas">
+<meta property="og:description" content="Piloto conceptual con datos sintéticos. ¿Qué mezcla de mineral deja espacio para la obra de cierre?">
+<meta property="og:image" content="https://ddev1822.github.io/DDev1822/recursos/productos/tailingslab-mina.png">
+<meta property="og:image:alt" content="Con un 55 % del acopio A y acceso directo a la obra, los relaves del plan simulado ocupan 65.300 m³.">
+<meta property="og:image:width" content="1038">
+<meta property="og:image:height" content="705">
+</head>
+<body id="arriba" class="inside">
+<a class="skip" href="#contenido">Ir al contenido</a>
+<header id="inicio"><div class="wrap bar">
+        <a href="index.html#arriba" class="brand"><img src="recursos/simbolo.png" width="34" height="35" alt=""><span class="brand-name">DS DeepDev <span class="brand-handle">(DDev1822)</span></span></a>
+        <nav aria-label="Navegación principal" id="nav"><a href="index.html#proyectos">Proyectos <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></nav>
+        <a class="lang" lang="en" hreflang="en" aria-label="Read in English" href="en/tailingslab.html" title="Read in English">EN</a>
+        <a href="https://github.com/DDev1822" class="gh">GitHub <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <button class="iconbtn burger" id="hamburguesa" aria-label="Menú" aria-controls="nav" aria-expanded="false" type="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 17h18"/></svg></button>
+        </div></header>
+<main id="contenido">
+    <section class="tl-intro">
+      <div class="wrap tl-grid">
+        <div>
+          <p class="meta">Relaves y cierre de minas</p>
+          <h1>DS TailingsLab<span>.</span></h1>
+          <h2>¿Qué mezcla de mineral deja espacio para la obra de cierre?</h2>
+          <p>Desarrollé un simulador que combina 21 mezclas de dos acopios con dos rutas para transportar el material de cobertura. Evalúa 42 planes semanales y descarta los que exceden el límite de agua fresca o la capacidad del depósito de relaves.</p>
+          <div class="tl-actions"><a class="primary" href="#escenarios">Comparar escenarios <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+            <span>Piloto conceptual con datos sintéticos</span></div>
+        </div>
+        <figure>
+          <a href="recursos/productos/tailingslab-mina.png" target="_blank" rel="noopener">
+            <img loading="eager" src="recursos/productos/tailingslab-mina.png" width="1038" height="705" alt="Con un 55 % del acopio A y acceso directo a la obra, los relaves del plan simulado ocupan 65.300 m³.">
+            <span>Ampliar <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg><span class="sr">(abre en otra pestaña)</span></span>
+          </a>
+          <figcaption>Vista de la mina con acceso directo a la obra de cierre.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap tl-grid" id="escenarios" aria-labelledby="tl-compare">
+      <div>
+        <p class="meta">Tres escenarios precalculados</p>
+        <h2 id="tl-compare">¿Cuándo cambia la ruta?</h2>
+        <p>Los dos acopios tienen la misma ley, pero responden de forma distinta al procesamiento. Para tratar 100.000 t por semana, la planta dispone de 34.000 m³ de agua fresca. Reservar el acceso directo a la obra ocupa 2.500 m³ del depósito.</p>
+        <p>Cambia la capacidad y observa qué plan queda primero. El modelo resta del margen semanal el costo adicional de trasladar la cobertura en dos etapas, actualizado a una tasa real anual del 10 %.</p>
+      </div>
+      <fieldset>
+        <legend>Capacidad bruta del depósito (m³)</legend>
+        <div class="tl-options">
+          <input class="sr" id="cap-68000" type="radio" name="capacity" value="68000" aria-controls="plan-68000" checked>
+          <label for="cap-68000">68.000</label><input class="sr" id="cap-66000" type="radio" name="capacity" value="66000" aria-controls="plan-66000">
+          <label for="cap-66000">66.000</label><input class="sr" id="cap-58000" type="radio" name="capacity" value="58000" aria-controls="plan-58000">
+          <label for="cap-58000">58.000</label>
+          <div class="tl-results" aria-live="polite" aria-atomic="true"><div id="plan-68000">
+          <p class="tl-count">28 de 42 planes viables</p>
+          <h3>55 % de A y 45 % de B <span>Acceso directo</span></h3><p>Reservar la vía directa deja 65.500&nbsp;m³ para relaves. La mezcla elegida ocupa 65.300&nbsp;m³ y deja 200&nbsp;m³ disponibles.</p>
+        </div><div id="plan-66000">
+          <p class="tl-count">21 de 42 planes viables</p>
+          <h3>60 % de A y 40 % de B <span>Con remanejo</span></h3><p>Al plan de acceso directo con 55 % de A le faltan 1.800&nbsp;m³. Ahora conviene trasladar la cobertura en dos etapas. La nueva mezcla deja unos 159&nbsp;m³ disponibles.</p>
+        </div><div id="plan-58000">
+          <p class="tl-count">0 de 42 planes viables</p>
+          <h3>Ningún plan cumple ambos límites</h3><p>Incluso la mezcla que genera menos relaves necesita unos 59.921&nbsp;m³. Cambiar de ruta no basta para procesar las 100.000 t previstas.</p>
+        </div></div>
+        </div>
+      </fieldset>
+    </section>
+    <section class="tl-chart">
+      <div class="wrap">
+        <p class="meta">Escenario inicial · 68.000 m³</p>
+        <h2>Los 42 planes de la semana</h2>
+        <figure>
+          <a href="recursos/productos/tailingslab-planes.png" target="_blank" rel="noopener">
+            <img loading="lazy" src="recursos/productos/tailingslab-planes.png" width="1968" height="692" alt="Comparación con datos sintéticos. Las cruces marcan planes que superan al menos un límite. Los importes son simulados.">
+            <span>Ampliar <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg><span class="sr">(abre en otra pestaña)</span></span>
+          </a>
+          <figcaption>Las cruces señalan los planes descartados. Los importes en dólares son simulados.</figcaption>
+        </figure>
+        <div class="tl-stack">
+          <div><h3>Herramientas utilizadas</h3><ul class="tools"><li>JavaScript</li><li>Canvas 2D</li><li>SVG</li><li>HTML</li><li>CSS</li><li>CSV</li><li>JSON</li></ul></div>
+          <img src="recursos/drillstone.png" loading="lazy" width="191" height="41" alt="DrillStone">
+        </div>
+      </div>
+    </section></main>
+<footer><div class="wrap"><span>© Danny Daniel Valderrama Gutiérrez</span><a href="#arriba">Volver arriba <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div></footer>
+
+<script src="recursos/sitio.js" defer></script>
+</body></html>

@@ -64,6 +64,22 @@ La plantilla pública organiza el trabajo, las pruebas y la documentación. Los 
 
 [Ver plantilla en GitHub](https://github.com/DDev1822/PlanMinUPN)
 
+## DS TailingsLab
+
+**Relaves y cierre de minas** · Piloto conceptual con datos sintéticos
+
+[![Con un 55 % del acopio A y acceso directo a la obra, los relaves del plan simulado ocupan 65.300 m³.](docs/recursos/productos/tailingslab-mina.png)](docs/recursos/productos/tailingslab-mina.png)
+
+[Mina](docs/recursos/productos/tailingslab-mina.png) · [42 planes](docs/recursos/productos/tailingslab-planes.png)
+
+Desarrollé un simulador que combina 21 mezclas de dos acopios con dos rutas para transportar el material de cobertura. Evalúa 42 planes semanales y descarta los que exceden el límite de agua fresca o la capacidad del depósito de relaves.
+
+En el escenario inicial, 28 planes cumplen ambos límites. Para elegir entre ellos, el simulador resta del margen semanal de la planta el costo de cierre que cambia según la ruta, expresado a valor presente.
+
+`JavaScript` · `Canvas 2D` · `SVG` · `HTML` · `CSS` · `CSV` · `JSON`
+
+[Comparar escenarios](https://ddev1822.github.io/DDev1822/tailingslab.html)
+
 ## MFV–LUJO
 
 **Planeamiento minero** · Estudio computacional

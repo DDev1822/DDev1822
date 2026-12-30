@@ -64,6 +64,7 @@ class SiteTests(unittest.TestCase):
 
     def test_project_catalogue(self):
         ids = [p["key"] for p in PROJECTS]
+        self.assertEqual(len(ids), 14)
         self.assertEqual(len(set(ids)), len(ids))
         for lang, folder, cases, md in (("es", DOCS, "casos.html", "PROYECTOS.md"),
                                          ("en", DOCS/"en", "projects.html", "PROJECTS.md")):
@@ -77,6 +78,24 @@ class SiteTests(unittest.TestCase):
                 self.assertIn(p[lang][0], text)
                 for t in p["tools"]:
                     self.assertIn("AI agents" if t == "Agentes de IA" and lang == "en" else t, text)
+
+    def test_tailingslab(self):
+        project = next(p for p in PROJECTS if p["key"] == "tailingslab")
+        self.assertEqual(project["group"], "min")
+        for lang, folder, readme in [("es", DOCS, "README.md"), ("en", DOCS/"en", "README.en.md")]:
+            path = folder / project["page"]
+            page = path.read_text(encoding="utf8")
+            url = "https://ddev1822.github.io/DDev1822/" + path.relative_to(DOCS).as_posix()
+            self.assertIn(f'<link rel="canonical" href="{url}">', page)
+            self.assertIn(project[lang][5], page)
+            self.assertIn(f'href="{project["page"]}" data-dialog="tailingslab"',
+                          (folder / "index.html").read_text(encoding="utf8"))
+            self.assertIn(url, (ROOT / readme).read_text(encoding="utf8"))
+            for view in project["screens"]:
+                self.assertIn(view["file"], page)
+            for capacity in [68000, 66000, 58000]:
+                self.assertIn(f'for="cap-{capacity}"', page)
+                self.assertIn(f'id="plan-{capacity}"', page)
 
     def test_readme_links(self):
         for md in ROOT.glob("*.md"):
@@ -237,7 +256,7 @@ class SiteTests(unittest.TestCase):
 
     def test_product_screens(self):
         examples = {p["key"]: p["screens"] for p in PROJECTS if p.get("screens")}
-        self.assertEqual(len(examples), 13)
+        self.assertEqual(len(examples), len(PROJECTS))
         self.assertEqual(set(examples), {p["key"] for p in PROJECTS})
         assets = DOCS / "recursos/productos"
         used = set()
@@ -270,13 +289,13 @@ class SiteTests(unittest.TestCase):
             self.assertIn('<body id="arriba"', page)
             self.assertIn('<header id="inicio">', page)
             self.assertIn('href="#arriba" class="brand"', page)
-            self.assertEqual(page.count('class="preview"'), 13)
+            self.assertEqual(page.count('class="preview"'), len(PROJECTS))
             for document in (page, stories):
                 self.assertNotIn("recursos/figuras/", document)
-                self.assertEqual(document.count('class="gallery"'), 13)
+                self.assertEqual(document.count('class="gallery"'), len(PROJECTS))
                 self.assertEqual(document.count('data-orientation="portrait"'), 2)
-                self.assertEqual(document.count('class="screen"'), 26)
-                self.assertEqual(document.count('target="_blank" rel="noopener"'), 26)
+                self.assertEqual(document.count('class="screen"'), 2 * len(PROJECTS))
+                self.assertEqual(document.count('target="_blank" rel="noopener"'), 2 * len(PROJECTS))
             for p in PROJECTS:
                 for i, im in enumerate(p.get("screens", [])):
                     key = "recursos/productos/" + im["file"]

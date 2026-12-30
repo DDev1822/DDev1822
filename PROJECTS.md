@@ -64,6 +64,22 @@ The public starter repository organizes project work, tests and documentation. E
 
 [View starter repository](https://github.com/DDev1822/PlanMinUPN)
 
+## DS TailingsLab
+
+**Tailings and mine closure** · Conceptual pilot with synthetic data
+
+[![With 55% of the feed from stockpile A and direct access to the site, the simulated plan uses 65,300 m³ of tailings storage.](docs/recursos/productos/tailingslab-mina.png)](docs/recursos/productos/tailingslab-mina.png)
+
+[Mine](docs/recursos/productos/tailingslab-mina.png) · [42 plans](docs/recursos/productos/tailingslab-planes.png)
+
+I built a simulator that compares 21 blends from two stockpiles and two routes for delivering cover material to a closure site. It rules out any of the 42 weekly plans that exceed the freshwater limit or the available tailings storage capacity.
+
+In the initial scenario, 28 plans meet both limits. To rank them, the simulator subtracts the present value of the route-dependent closure cost from the plant’s weekly operating margin.
+
+`JavaScript` · `Canvas 2D` · `SVG` · `HTML` · `CSS` · `CSV` · `JSON`
+
+[Compare scenarios](https://ddev1822.github.io/DDev1822/en/tailingslab.html)
+
 ## MFV–LUJO
 
 **Mine planning** · Computational study

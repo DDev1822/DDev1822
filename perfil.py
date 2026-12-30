@@ -1,6 +1,6 @@
 """Build Markdown for GitHub using the public project catalogue."""
 from pathlib import Path
-from generar import projects,tools,save,root,gh,fullname,orcid,li
+from generar import projects,tools,save,root,gh,fullname,orcid,li,site
 from formacion import training, pdf, issued
 import os
 
@@ -106,6 +106,7 @@ UPN awarded me two INNOVA recognitions and Teaching Excellence in 2026. I receiv
     line2=tr("Aporte","Contribution")
     line3=tr("Herramientas","Tools")
     sample={
+        "tailingslab":tr("Desarrollé un piloto que compara 42 planes de mezcla y cierre con límites de agua y espacio para relaves. Los datos son sintéticos.","Built a pilot comparing 42 blending and closure plans under freshwater and tailings storage limits using synthetic data."),
         "simulador":tr("Integré seis fases de minado en un visor 3D para evaluar escenarios económicos.","Integrated six mining phases in a 3D viewer for economic scenario analysis."),
         "observatorio":tr("Publiqué un [mapa con doce casos](https://ddev1822.github.io/Conflictos_Mineros/) y sus fuentes documentales.","Published a [map of twelve cases](https://ddev1822.github.io/Conflictos_Mineros/) with documentary sources."),
         "genesis":tr("Dirijo el desarrollo de un campus de formación minera. Probamos las evaluaciones localmente con datos simulados.","I lead the development of a mining education platform. We tested assessments locally with synthetic data."),
@@ -119,12 +120,17 @@ UPN awarded me two INNOVA recognitions and Teaching Excellence in 2026. I receiv
         title,cat,pitch,job,detail,state=p[lang]
         k=p["key"]
         stack=tools(p,lang)
+        detail_url=site+tr("","en/")+p["page"] if link_pages and p.get("page") else ""
         if k in sample:
             name=shortnames.get(k,title)
+            if detail_url:
+                name=f'[{name}]({detail_url})'
             if k in ('observatorio','planmin'):
                 name=f'[{name}]({p["links"][-1][2]})'
             shown.append("| "+name+" | "+sample[k]+" | "+", ".join(stack[:3])+" |")
         links=' · '.join(f"[{tr(a,b)}]({dest})" for a,b,dest in p.get('links',[]))
+        if detail_url:
+            links=" · ".join(filter(None,[links,f"[{tr('Comparar escenarios','Compare scenarios')}]({detail_url})"]))
         media=""
         if p.get("screens"):
             screen=p["screens"][0]
