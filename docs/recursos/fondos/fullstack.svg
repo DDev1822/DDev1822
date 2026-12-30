@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250">
+<defs>
+<linearGradient id="window" x2=".8" y2="1"><stop stop-color="#182155" offset="0.00"/><stop stop-color="#342570" offset="1.00"/></linearGradient>
+<linearGradient id="side" x2=".8" y2="1"><stop stop-color="#6c50f8" offset="0.00"/><stop stop-color="#9b9aff" offset="0.50"/><stop stop-color="#392c9c" offset="1.00"/></linearGradient>
+<linearGradient id="badge" x2=".8" y2="1"><stop stop-color="#b781ff" offset="0.00"/><stop stop-color="#6751e9" offset="0.50"/><stop stop-color="#472acc" offset="1.00"/></linearGradient>
+</defs>
+<g stroke-width="1.7" stroke="#655bcf" opacity=".6" fill="none">
+ <path d="M40 66h159l57 58h80M90 194h119l58-58h77M279 111l72-72h224l65 65M394 148h111l48 48h87"/>
+ <circle cx="279" cy="111" r="5"/><circle cx="209" cy="194" r="5"/><circle cx="575" cy="39" r="6"/>
+</g>
+<g transform="translate(294 50) skewY(-6) rotate(4)">
+ <rect x="12" y="13" width="238" height="148" rx="16" fill="url(#side)"/>
+ <rect width="238" height="148" rx="16" fill="url(#window)" stroke="#daddff" stroke-width="2"/>
+ <path d="M0 31h238" stroke="#fff" opacity=".45"/>
+ <g fill="#fff"><circle cx="17" cy="16" r="4.2" fill="#ffaf69"/><circle cx="31" cy="16" r="4.2" fill="#7cf9dc"/><circle cx="45" cy="16" r="4.2"/></g>
+ <g stroke-width="7" stroke-linecap="round" fill="none">
+  <path d="M22 51h26m11 0h64M40 69h38m13 0h50M40 88h17m11 0h35M22 106h37M40 124h65" stroke="#625ede"/>
+  <path d="M22 51h26M40 88h17M22 106h37" stroke="#fe9572"/><path d="M91 69h50M40 124h65" stroke="#5aecda"/>
+ </g>
+</g>
+<g transform="translate(444 81) rotate(7 60 50)">
+ <rect x="6" y="8" width="122" height="94" rx="21" fill="#4732ae"/>
+ <rect width="122" height="94" rx="21" fill="url(#badge)" stroke="#e6dbff" stroke-width="2"/>
+ <path d="M37 30 19 47l18 17M85 30l18 17-18 17M69 20 53 74" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="m268 37 5 14 14 5-14 5-5 14-5-14-14-5 14-5zm314 102 4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#fff"/>
+</svg>

@@ -1,0 +1,453 @@
+{
+  "fullstack": "https://github.com/DDev1822/FullStack",
+  "fcc": [
+    {
+      "name": "Legacy Full-Stack Developer Certification",
+      "date": "2026-08-26",
+      "url": "https://www.freecodecamp.org/certification/ddev182/full-stack",
+      "group": "full",
+      "hours": 1800
+    },
+    {
+      "name": "Python Developer Certification · V9",
+      "date": "2026-06-17",
+      "url": "https://www.freecodecamp.org/certification/ddev182/python-v9",
+      "group": "data"
+    },
+    {
+      "name": "Data Analysis with Python",
+      "date": "2026-08-26",
+      "url": "https://www.freecodecamp.org/certification/ddev182/data-analysis-with-python-v7",
+      "group": "data"
+    },
+    {
+      "name": "Machine Learning with Python",
+      "date": "2026-08-26",
+      "url": "https://www.freecodecamp.org/certification/ddev182/machine-learning-with-python-v7",
+      "group": "data"
+    },
+    {
+      "name": "Scientific Computing with Python",
+      "date": "2026-08-26",
+      "url": "https://www.freecodecamp.org/certification/ddev182/scientific-computing-with-python-v7",
+      "group": "data"
+    },
+    {
+      "name": "Responsive Web Design · V9",
+      "date": "2026-06-24",
+      "url": "https://www.freecodecamp.org/certification/ddev182/responsive-web-design-v9",
+      "group": "front"
+    },
+    {
+      "name": "JavaScript · V9",
+      "date": "2026-06-24",
+      "url": "https://www.freecodecamp.org/certification/ddev182/javascript-v9",
+      "group": "front"
+    },
+    {
+      "name": "Front-End Development Libraries · V9",
+      "date": "2026-08-05",
+      "url": "https://www.freecodecamp.org/certification/ddev182/front-end-development-libraries-v9",
+      "group": "front"
+    },
+    {
+      "name": "Legacy Responsive Web Design · V8",
+      "date": "2026-06-20",
+      "url": "https://www.freecodecamp.org/certification/ddev182/responsive-web-design",
+      "group": "front"
+    },
+    {
+      "name": "Legacy JavaScript Algorithms and Data Structures · V7",
+      "date": "2026-06-20",
+      "url": "https://www.freecodecamp.org/certification/ddev182/javascript-algorithms-and-data-structures",
+      "group": "front"
+    },
+    {
+      "name": "Front-End Development Libraries · V8",
+      "date": "2026-06-20",
+      "url": "https://www.freecodecamp.org/certification/ddev182/front-end-development-libraries",
+      "group": "front"
+    },
+    {
+      "name": "Data Visualization · V8",
+      "date": "2026-06-20",
+      "url": "https://www.freecodecamp.org/certification/ddev182/data-visualization",
+      "group": "data"
+    },
+    {
+      "name": "Back-End Development and APIs · V8",
+      "date": "2026-08-26",
+      "url": "https://www.freecodecamp.org/certification/ddev182/back-end-development-and-apis",
+      "group": "back"
+    },
+    {
+      "name": "Legacy Information Security and Quality Assurance",
+      "date": "2026-08-26",
+      "url": "https://www.freecodecamp.org/certification/ddev182/information-security-and-quality-assurance",
+      "group": "back"
+    },
+    {
+      "name": "Legacy Front-End",
+      "date": "2026-08-26",
+      "url": "https://www.freecodecamp.org/certification/ddev182/legacy-front-end",
+      "group": "front"
+    },
+    {
+      "name": "Legacy Back-End",
+      "date": "2026-08-26",
+      "url": "https://www.freecodecamp.org/certification/ddev182/legacy-back-end",
+      "group": "back"
+    },
+    {
+      "name": "Quality Assurance",
+      "date": "2026-08-26",
+      "url": "https://www.freecodecamp.org/certification/ddev182/quality-assurance-v7",
+      "group": "back"
+    }
+  ],
+  "specializations": [
+    {
+      "name": "Applied Data Science with Python",
+      "school": "University of Michigan",
+      "courses": 5,
+      "year": 2026,
+      "es": "Analicé datos, entrené modelos predictivos y estudié textos y redes sociales con Python.",
+      "en": "I analyzed data, trained predictive models and explored text and social networks with Python.",
+      "url": "https://coursera.org/verify/specialization/H76PDRZ4HXXN"
+    },
+    {
+      "name": "MLOps | Machine Learning Operations",
+      "school": "Duke University",
+      "courses": 4,
+      "year": 2026,
+      "es": "Practiqué el seguimiento y despliegue de modelos con MLflow, Azure ML y Amazon SageMaker.",
+      "en": "I practiced tracking and deploying models with MLflow, Azure ML and Amazon SageMaker.",
+      "url": "https://coursera.org/verify/specialization/590S7UK0LVIR"
+    },
+    {
+      "name": "Python for Everybody",
+      "school": "University of Michigan",
+      "courses": 5,
+      "year": 2026,
+      "es": "Extraje datos de servicios web, los guardé en bases de datos y visualicé los resultados.",
+      "en": "I collected data from web services, stored it in databases and visualized the results.",
+      "url": "https://coursera.org/verify/specialization/HHDQ4RK7D1MI"
+    }
+  ],
+  "courses": [
+    {
+      "es": "Design Thinking, parte 1 · IA generativa",
+      "en": "Design Thinking, part 1 · Generative AI",
+      "school": "Pontificia Universidad Católica del Perú",
+      "year": 2026,
+      "url": "https://coursera.org/verify/8T6GOT7YI33N"
+    },
+    {
+      "es": "IA para todos",
+      "en": "AI for Everyone",
+      "school": "DeepLearning.AI",
+      "year": 2024,
+      "url": "https://coursera.org/verify/UYES7LYFXP59"
+    },
+    {
+      "es": "Fundamentals of Software Architecture for Big Data",
+      "en": "Fundamentals of Software Architecture for Big Data",
+      "school": "University of Colorado Boulder",
+      "year": 2026,
+      "url": "https://coursera.org/verify/EQU6HU3V7VL4"
+    },
+    {
+      "es": "Approximation Algorithms and Linear Programming",
+      "en": "Approximation Algorithms and Linear Programming",
+      "school": "University of Colorado Boulder",
+      "year": 2026,
+      "url": "https://coursera.org/verify/PQISCKG055UR"
+    }
+  ],
+  "examples": [
+    {
+      "es": "Recomendador de libros",
+      "en": "Book recommender",
+      "tools": {
+        "es": "Python · KNN · scikit-learn",
+        "en": "Python · KNN · scikit-learn"
+      },
+      "url": "https://colab.research.google.com/github/DDev1822/FullStack/blob/main/book-recommendation-engine-knn/fcc_book_recommendation_knn.ipynb"
+    },
+    {
+      "es": "Clasificador de gatos y perros",
+      "en": "Cat and dog classifier",
+      "tools": {
+        "es": "Python · TensorFlow · Keras",
+        "en": "Python · TensorFlow · Keras"
+      },
+      "url": "https://github.com/DDev1822/FullStack/tree/main/cat-dog-image-classifier"
+    },
+    {
+      "es": "Gestor de incidencias",
+      "en": "Issue tracker",
+      "tools": {
+        "es": "Express · Mocha · Chai",
+        "en": "Express · Mocha · Chai"
+      },
+      "url": "https://github.com/DDev1822/FullStack/tree/main/issue-tracker"
+    },
+    {
+      "es": "API de metadatos de archivos",
+      "en": "File metadata API",
+      "tools": {
+        "es": "Node.js · Express · Multer",
+        "en": "Node.js · Express · Multer"
+      },
+      "url": "https://github.com/DDev1822/FullStack/tree/main/file-metadata-microservice"
+    }
+  ],
+  "microsoft": {
+    "plan": {
+      "es": "AI Engineer Career Path",
+      "en": "AI Engineer Career Path",
+      "date": "2026-07-18",
+      "url": "https://learn.microsoft.com/es-es/plans/odgoumq07e4x83",
+      "en_url": "https://learn.microsoft.com/en-us/plans/odgoumq07e4x83",
+      "milestones": 2,
+      "total": 2
+    },
+    "paths": [
+      {
+        "es": "Desarrollo de soluciones de lenguaje natural en Azure",
+        "en": "Develop natural language solutions in Azure",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/paths/develop-language-solutions-azure-ai/",
+        "en_url": "https://learn.microsoft.com/en-us/training/paths/develop-language-solutions-azure-ai/"
+      },
+      {
+        "es": "C# · Parte 1 · Primer programa",
+        "en": "C# · Part 1 · First program",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/paths/get-started-c-sharp-part-1/",
+        "en_url": "https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-1/"
+      },
+      {
+        "es": "C# · Parte 2 · Aplicaciones de consola",
+        "en": "C# · Part 2 · Console applications",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/paths/get-started-c-sharp-part-2/",
+        "en_url": "https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-2/"
+      },
+      {
+        "es": "C# · Parte 3 · Lógica de consola",
+        "en": "C# · Part 3 · Console logic",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/paths/get-started-c-sharp-part-3/",
+        "en_url": "https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-3/"
+      }
+    ],
+    "azure": [
+      {
+        "es": "Traducción de texto y voz en Foundry",
+        "en": "Text and speech translation in Foundry",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/translate-text-speech/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/translate-text-speech/"
+      },
+      {
+        "es": "Agente de voz en tiempo real en Foundry",
+        "en": "Real-time voice agent in Foundry",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/develop-voice-live-agent/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/develop-voice-live-agent/"
+      },
+      {
+        "es": "Agente de voz con el servidor MCP de Azure Speech",
+        "en": "Voice agent with the Azure Speech MCP server",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/develop-speech-agent-speech-mcp/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/develop-speech-agent-speech-mcp/"
+      },
+      {
+        "es": "Aplicaciones de voz con Azure Speech",
+        "en": "Speech-enabled applications with Azure Speech",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/create-speech-enabled-apps/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/create-speech-enabled-apps/"
+      },
+      {
+        "es": "IA generativa con interacción por voz",
+        "en": "Voice-enabled generative AI",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/develop-generative-ai-audio-apps/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/develop-generative-ai-audio-apps/"
+      },
+      {
+        "es": "Agente de análisis de texto con Azure Language y MCP",
+        "en": "Text analysis agent with Azure Language and MCP",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/develop-text-analysis-agent-language-mcp/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/develop-text-analysis-agent-language-mcp/"
+      },
+      {
+        "es": "Análisis de texto en Foundry",
+        "en": "Text analysis in Foundry",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/analyze-text-ai-language/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/analyze-text-ai-language/"
+      }
+    ],
+    "csharp": [
+      {
+        "es": "Modificación de cadenas en C#",
+        "en": "String manipulation in C#",
+        "date": "2026-07-19",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-modify-content/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-modify-content/"
+      },
+      {
+        "es": "Selección de tipos de datos",
+        "en": "Choosing data types",
+        "date": "2026-07-19",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-choose-data-type/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-choose-data-type/"
+      },
+      {
+        "es": "Desafío de decisiones y bucles en C#",
+        "en": "Branching and loops challenge in C#",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/challenge-project-develop-branching-looping-structures-c-sharp/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/challenge-project-develop-branching-looping-structures-c-sharp/"
+      },
+      {
+        "es": "Proyecto guiado de condiciones y bucles",
+        "en": "Guided project on branching and loops",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/guided-project-develop-conditional-branching-looping/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/guided-project-develop-conditional-branching-looping/"
+      },
+      {
+        "es": "Bucles do-while y while",
+        "en": "do-while and while loops",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-do-while/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-do-while/"
+      },
+      {
+        "es": "Iteraciones con for",
+        "en": "Iteration with for",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-for/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-for/"
+      },
+      {
+        "es": "Selección con switch y case",
+        "en": "Selection with switch and case",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-switch-case/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-switch-case/"
+      },
+      {
+        "es": "Bloques de código y ámbito de variables",
+        "en": "Code blocks and variable scope",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-code-blocks/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-code-blocks/"
+      },
+      {
+        "es": "Expresiones booleanas",
+        "en": "Boolean expressions",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-evaluate-boolean-expressions/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-evaluate-boolean-expressions/"
+      },
+      {
+        "es": "Proyecto guiado de matrices y condiciones",
+        "en": "Guided project on arrays and conditions",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/guided-project-arrays-iteration-selection/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/guided-project-arrays-iteration-selection/"
+      },
+      {
+        "es": "Convenciones y legibilidad del código",
+        "en": "Conventions and readable code",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-readable-code/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-readable-code/"
+      },
+      {
+        "es": "Matrices y recorridos con foreach",
+        "en": "Arrays and foreach iteration",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-arrays/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-arrays/"
+      },
+      {
+        "es": "Desafío de matrices con foreach e if",
+        "en": "Arrays challenge with foreach and if",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/challenge-project-arrays-iteration-selection/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/challenge-project-arrays-iteration-selection/"
+      },
+      {
+        "es": "Decisiones con if, else if y else",
+        "en": "Decisions with if, else if and else",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-if-elseif-else/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-if-elseif-else/"
+      },
+      {
+        "es": "Métodos de la biblioteca de clases .NET",
+        "en": ".NET class library methods",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-call-methods/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-call-methods/"
+      },
+      {
+        "es": "Configuración de Visual Studio Code",
+        "en": "Visual Studio Code setup",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/install-configure-visual-studio-code/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/install-configure-visual-studio-code/"
+      },
+      {
+        "es": "Cálculo guiado del promedio final (GPA)",
+        "en": "Guided project on calculating a final GPA",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/guided-project-calculate-final-gpa/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/guided-project-calculate-final-gpa/"
+      },
+      {
+        "es": "Cálculo e impresión de calificaciones",
+        "en": "Calculating and printing grades",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/guided-project-calculate-print-student-grades/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/guided-project-calculate-print-student-grades/"
+      },
+      {
+        "es": "Operaciones numéricas en C#",
+        "en": "Numeric operations in C#",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-basic-operations/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-basic-operations/"
+      },
+      {
+        "es": "Literales y variables",
+        "en": "Literals and variables",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-literals-variables/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-literals-variables/"
+      },
+      {
+        "es": "Formato básico de cadenas",
+        "en": "Basic string formatting",
+        "date": "2026-07-18",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-basic-formatting/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-basic-formatting/"
+      },
+      {
+        "es": "Primer código en C#",
+        "en": "First lines of C# code",
+        "date": "2026-06-21",
+        "url": "https://learn.microsoft.com/es-es/training/modules/csharp-write-first/",
+        "en_url": "https://learn.microsoft.com/en-us/training/modules/csharp-write-first/"
+      }
+    ]
+  }
+}

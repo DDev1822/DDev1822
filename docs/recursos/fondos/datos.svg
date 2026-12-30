@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250">
+<defs>
+<linearGradient id="base" x2=".8" y2="1"><stop stop-color="#87e2bc" offset="0.00"/><stop stop-color="#32b6a0" offset="1.00"/></linearGradient>
+<linearGradient id="col" x2=".8" y2="1"><stop stop-color="#18c1b2" offset="0.00"/><stop stop-color="#008477" offset="1.00"/></linearGradient>
+<linearGradient id="shade" x2=".8" y2="1"><stop stop-color="#007476" offset="0.00"/><stop stop-color="#134858" offset="1.00"/></linearGradient>
+</defs>
+<g transform="translate(262 22)" stroke-linejoin="round">
+ <path d="m-81 151 190-53 288 65-190 53z" fill="url(#base)" opacity=".52"/>
+ <path d="M-179 88H379M-179 52H379M-179 124H379M-179 16H379" fill="none" stroke="#056c73" stroke-dasharray="5 6" opacity=".39"/>
+ <g transform="translate(0 127)">
+  <path d="m0 0 20-9 26 9-20 10z" fill="#aefff3" stroke="#effffe" stroke-width="1.5"/>
+  <path d="m0 0 26 10v38l-26-10z" fill="url(#col)"/>
+  <path d="m26 10 20-10v38l-20 10z" fill="url(#shade)"/>
+ </g>
+ <g transform="translate(55 83)">
+  <path d="m0 0 20-9 26 9-20 10z" fill="#aefff3" stroke="#effffe" stroke-width="1.5"/>
+  <path d="m0 0 26 10v82l-26-10z" fill="url(#col)"/>
+  <path d="m26 10 20-10v82l-20 10z" fill="url(#shade)"/>
+ </g>
+ <g transform="translate(110 103)">
+  <path d="m0 0 20-9 26 9-20 10z" fill="#aefff3" stroke="#effffe" stroke-width="1.5"/>
+  <path d="m0 0 26 10v62l-26-10z" fill="url(#col)"/>
+  <path d="m26 10 20-10v62l-20 10z" fill="url(#shade)"/>
+ </g>
+ <g transform="translate(165 48)">
+  <path d="m0 0 20-9 26 9-20 10z" fill="#aefff3" stroke="#effffe" stroke-width="1.5"/>
+  <path d="m0 0 26 10v117l-26-10z" fill="url(#col)"/>
+  <path d="m26 10 20-10v117l-20 10z" fill="url(#shade)"/>
+ </g>
+ <g transform="translate(220 18)">
+  <path d="m0 0 20-9 26 9-20 10z" fill="#aefff3" stroke="#effffe" stroke-width="1.5"/>
+  <path d="m0 0 26 10v147l-26-10z" fill="url(#col)"/>
+  <path d="m26 10 20-10v147l-20 10z" fill="url(#shade)"/>
+ </g>
+ <path d="m-42 133 65-40 56-43 55 22 55-38 57-36 62 9" fill="none" stroke="#fff9e6" stroke-width="11"/>
+ <path d="m-42 133 65-40 56-43 55 22 55-38 57-36 62 9" fill="none" stroke="#fa753b" stroke-width="6"/>
+ <g fill="#fa753b" stroke="#fff" stroke-width="3"><circle cx="23" cy="93" r="8"/><circle cx="79" cy="50" r="8"/><circle cx="134" cy="72" r="8"/><circle cx="189" cy="34" r="8"/><circle cx="246" cy="-2" r="8"/><circle cx="308" cy="7" r="8"/></g>
+</g>
+</svg>

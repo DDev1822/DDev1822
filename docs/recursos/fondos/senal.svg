@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250">
+<defs>
+<linearGradient id="sphere" x2=".8" y2="1"><stop stop-color="#ffffff" offset="0.00"/><stop stop-color="#d5c1ff" offset="0.50"/><stop stop-color="#8c77ee" offset="1.00"/></linearGradient>
+<linearGradient id="spectrum" x2=".8" y2="1"><stop stop-color="#7353ee" offset="0.00"/><stop stop-color="#4623b7" offset="0.50"/><stop stop-color="#de2276" offset="1.00"/></linearGradient>
+</defs>
+<g transform="translate(449 100) rotate(-17)">
+ <circle r="90" fill="url(#sphere)" opacity=".78"/>
+ <g stroke="#8136c6" stroke-width="1.5" fill="none" opacity=".59">
+  <circle r="90"/><ellipse rx="45" ry="90"/><ellipse rx="78" ry="90"/><path d="M-89 0H89M0-90V90M-75-49Q0-18 75-49M-75 49Q0 80 75 49M-52-73Q0-51 52-73"/>
+  <ellipse rx="135" ry="40" transform="rotate(-15)" stroke-width="2" stroke-dasharray="4 6"/>
+ </g>
+ <circle cx="93" cy="-53" r="7" fill="#ee4680" stroke="#fff" stroke-width="3"/>
+ <circle cx="-106" cy="47" r="7" fill="#6b23df" stroke="#fff" stroke-width="3"/>
+</g>
+<path fill="none" stroke="#fff" stroke-width="3" opacity=".9" d="M50 108h590"/>
+<path stroke="url(#spectrum)" stroke-width="6" stroke-linecap="round" fill="none" d="M18 103v10M28 103v10M38 105v6M48 102v12M58 104v8M68 104v8M78 104v8M88 104v8M98 102v12M108 105v6M118 104v8M128 102v12M138 105v6M148 104v8M158 104v8M168 103v10M178 104v8M188 105v6M198 102v12M208 104v8M218 105v6M228 103v10M238 104v8M248 102v12M258 105v6M268 102v12M278 94v28M288 103v10M298 97v22M308 89v38M318 86v44M328 86v44M338 98v20M348 64v88M358 86v44M368 100v16M378 90v36M388 99v18M398 97v22M408 101v14M418 95v26M428 68v80M438 96v24M448 73v70M458 48v120M468 66v84M478 70v76M488 89v38M498 55v106M508 88v40M518 101v14M528 89v38M538 98v20M548 92v32M558 94v28M568 88v40M578 71v74M588 102v12M598 97v22M608 98v20M618 104v8M628 104v8M638 105v6"/>
+</svg>

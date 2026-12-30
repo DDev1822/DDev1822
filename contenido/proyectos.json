@@ -1,0 +1,750 @@
+[
+  {
+    "key": "simulador",
+    "tools": [
+      "TypeScript",
+      "React",
+      "Three.js",
+      "Azure OpenAI",
+      "Cloudflare Workers"
+    ],
+    "group": "min",
+    "es": [
+      "DSRL Global Simulator",
+      "Simulación 3D",
+      "¿Cómo cambia el valor de una mina al variar la ley de corte?",
+      "Integré un visor 3D de seis fases de minado con el análisis de tonelaje y valor actual neto. El usuario puede comparar escenarios antes de modificar sus supuestos.",
+      "El asistente de IA propone cambios. La persona que analiza el plan revisa los ajustes y decide cuáles aplicar.",
+      "Visor y motor de escenarios"
+    ],
+    "en": [
+      "DSRL Global Simulator",
+      "3D simulation",
+      "How does a change in cut-off grade affect mine value?",
+      "I integrated a six-phase 3D mine viewer with tonnage and net present value analysis. Users can compare scenarios before changing their assumptions.",
+      "An AI assistant suggests changes. The analyst reviews each proposal and decides whether to apply it.",
+      "Viewer and scenario engine"
+    ],
+    "screens": [
+      {
+        "file": "simulador-base.jpg",
+        "width": 1413,
+        "height": 847,
+        "es": [
+          "Escenario base",
+          "Curva económica y tajo 3D en una simulación académica de la ley de corte."
+        ],
+        "en": [
+          "Base scenario",
+          "Economic curve and 3D pit in a classroom simulation of cut-off grade."
+        ]
+      },
+      {
+        "file": "simulador-ia.jpg",
+        "width": 1413,
+        "height": 847,
+        "es": [
+          "Global AI",
+          "El asistente explica cómo cambian los costos del escenario simulado."
+        ],
+        "en": [
+          "Global AI",
+          "The assistant explains cost changes in the simulated scenario."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "genesis",
+    "tools": [
+      "Python",
+      "JavaScript",
+      "SQLite",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "group": "edu",
+    "es": [
+      "GÉNESIS · DS LearnLab",
+      "Tecnología educativa",
+      "Un campus de ingeniería con una vista distinta para cada rol.",
+      "Dirijo el desarrollo de un campus para la formación minera. El piloto local conecta dirección, coordinación, docentes y estudiantes. Probamos la publicación, entrega y calificación de tareas con datos simulados.",
+      "El piloto utiliza Python, JavaScript y SQLite. El núcleo académico usa FastAPI y PostgreSQL. En un ensayo separado evaluamos la búsqueda y cita de materiales de Kai Copilot con 84 consultas sintéticas.",
+      "Piloto local con datos simulados"
+    ],
+    "en": [
+      "GÉNESIS · DS LearnLab",
+      "Education technology",
+      "An engineering campus with a different workspace for each role.",
+      "I lead development of a mining education platform. Its local pilot connects administrators, program coordinators, teachers and students. We tested assignment publication, submission and grading with synthetic data.",
+      "The pilot uses Python, JavaScript and SQLite. The academic core uses FastAPI and PostgreSQL. A separate test used 84 synthetic queries to evaluate how Kai Copilot finds and cites course materials.",
+      "Local pilot with synthetic data"
+    ],
+    "screens": [
+      {
+        "file": "genesis-campus.png",
+        "width": 1440,
+        "height": 950,
+        "es": [
+          "Campus",
+          "Pantalla de acceso al campus de ingeniería de DS LearnLab."
+        ],
+        "en": [
+          "Campus",
+          "Sign-in screen for the DS LearnLab engineering campus."
+        ]
+      },
+      {
+        "file": "genesis-docente.png",
+        "width": 1440,
+        "height": 1083,
+        "es": [
+          "Panel docente",
+          "Programa, recursos y evaluaciones de Introducción a la Ingeniería de Minas en el piloto."
+        ],
+        "en": [
+          "Instructor view",
+          "Syllabus, resources and assessments for Introduction to Mining Engineering in the pilot."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "observatorio",
+    "tools": [
+      "TypeScript",
+      "Next.js",
+      "React",
+      "Leaflet",
+      "React Flow",
+      "Zod"
+    ],
+    "group": "web",
+    "es": [
+      "Observatorio de Conflictos Mineros del Perú",
+      "Cartografía web",
+      "Doce casos para investigar conflictos mineros a partir de sus fuentes.",
+      "Publiqué un mapa que relaciona hechos, territorios y actores. Cada caso reúne documentos que permiten contrastar los relatos antes de sacar conclusiones.",
+      "También se pueden comparar las inscripciones del Registro Integral de Formalización Minera por departamento y fecha. El portal tiene fines académicos.",
+      "Mapa interactivo publicado"
+    ],
+    "en": [
+      "Mining Conflicts Observatory of Peru",
+      "Web mapping",
+      "Explore twelve mining conflicts through their source documents.",
+      "I published an interactive map that connects events, places and stakeholders. Each case brings together documents so readers can compare accounts and form their own conclusions.",
+      "The portal also compares records in Peru’s mining formalization registry by region and date. It is designed for academic use.",
+      "Published interactive map"
+    ],
+    "links": [
+      [
+        "Abrir el mapa",
+        "Open map",
+        "https://ddev1822.github.io/Conflictos_Mineros/"
+      ],
+      [
+        "Código en GitHub",
+        "Code on GitHub",
+        "https://github.com/DDev1822/Conflictos_Mineros"
+      ]
+    ],
+    "screens": [
+      {
+        "file": "observatorio-mapa.jpg",
+        "width": 1905,
+        "height": 911,
+        "es": [
+          "Mapa · abr. 2026",
+          "Mapa de calor de los conflictos mineros del Perú en abril de 2026, con base cartográfica de OpenStreetMap."
+        ],
+        "en": [
+          "Map · Apr 2026",
+          "Peruvian mining conflicts heat map for April 2026, with a basemap by OpenStreetMap contributors."
+        ]
+      },
+      {
+        "file": "observatorio-relaciones.png",
+        "width": 1440,
+        "height": 980,
+        "es": [
+          "Relaciones",
+          "Grafo que relaciona el registro de formalización minera con las normas y fuentes del Observatorio."
+        ],
+        "en": [
+          "Relationships",
+          "Graph linking the mining formalization registry to regulations and sources in the Observatory."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "planmin",
+    "tools": [
+      "Python",
+      "PyCharm",
+      "Git",
+      "GitHub",
+      "Excel",
+      "Agentes de IA"
+    ],
+    "group": "edu",
+    "es": [
+      "PlanMinUPN",
+      "Docencia con IA",
+      "Cinco equipos, una base de código y una pregunta de ingeniería por resolver.",
+      "Diseñé la experiencia de Planeamiento de Minado y guié a cinco equipos en el uso de Python y agentes de IA. Cada equipo programó sus propios algoritmos para validar datos y visualizar trayectorias de sondajes en 3D.",
+      "La plantilla pública organiza el trabajo, las pruebas y la documentación. Los algoritmos de los estudiantes son de sus respectivos equipos.",
+      "Plantilla docente pública"
+    ],
+    "en": [
+      "PlanMinUPN",
+      "AI-assisted teaching",
+      "Five teams and a shared starting point for a mine planning challenge.",
+      "I designed the course project and guided five teams in the use of Python and AI agents. Each team wrote its own algorithms to validate data and visualize drillhole trajectories in 3D.",
+      "The public starter repository organizes project work, tests and documentation. Each team owns its student-written algorithms.",
+      "Public teaching template"
+    ],
+    "links": [
+      [
+        "Ver plantilla en GitHub",
+        "View starter repository",
+        "https://github.com/DDev1822/PlanMinUPN"
+      ]
+    ],
+    "screens": [
+      {
+        "file": "planmin-sondajes.png",
+        "width": 1536,
+        "height": 820,
+        "es": [
+          "Sondajes 3D",
+          "Visor de los 42 sondajes de Quebrada Verde, el caso de demostración docente DS00."
+        ],
+        "en": [
+          "3D drillholes",
+          "3D view of 42 drillholes at Quebrada Verde, the DS00 teaching example."
+        ]
+      },
+      {
+        "file": "planmin-litologia.png",
+        "width": 1144,
+        "height": 1014,
+        "es": [
+          "Litología",
+          "Trayectorias de los sondajes e intervalos litológicos por color en el ejemplo docente DS00."
+        ],
+        "en": [
+          "Lithology",
+          "Drillhole paths and color-coded lithological intervals in the DS00 teaching example."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "flujo",
+    "tools": [
+      "Python",
+      "NumPy",
+      "pandas",
+      "Matplotlib",
+      "SciPy",
+      "HiGHS"
+    ],
+    "group": "min",
+    "es": [
+      "MFV–LUJO",
+      "Planeamiento minero",
+      "Ocho planes de extracción bajo las mismas restricciones.",
+      "Modelé el flujo de valor y comparé ocho calendarios de extracción. Para cada alternativa verifiqué el orden de los bloques, la capacidad de producción y el balance de inventarios.",
+      "El módulo de optimización de vida de mina usa SciPy y HiGHS. Los ocho planes corresponden a un experimento de comparación con un evaluador común.",
+      "Estudio computacional"
+    ],
+    "en": [
+      "MFV–LUJO",
+      "Mine planning",
+      "Eight extraction schedules tested under the same constraints.",
+      "I modeled value flows and compared eight mining schedules. For each one I checked block precedence, production capacity and inventory balance.",
+      "The life-of-mine optimization module uses SciPy and HiGHS. The eight schedules came from a comparison experiment with a common evaluator.",
+      "Computational study"
+    ],
+    "screens": [
+      {
+        "file": "mfv-lujo-planes.png",
+        "width": 2161,
+        "height": 1185,
+        "es": [
+          "Ocho planes",
+          "Valor actual neto de los ocho planes de extracción frente al óptimo de referencia del experimento."
+        ],
+        "en": [
+          "Eight plans",
+          "Net present value of eight extraction schedules against the reference optimum in the experiment."
+        ]
+      },
+      {
+        "file": "mfv-lujo-comparacion.png",
+        "width": 1980,
+        "height": 990,
+        "es": [
+          "Comparación",
+          "Comparación de la referencia lineal, LUJO A2A y el plan exportado de Whittle con el mismo criterio de evaluación."
+        ],
+        "en": [
+          "Comparison",
+          "Linear programming reference, LUJO A2A and the exported Whittle schedule evaluated with the same objective."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "roadlab",
+    "tools": [
+      "Python",
+      "NumPy",
+      "pandas",
+      "PyArrow",
+      "Parquet",
+      "HTML",
+      "JavaScript"
+    ],
+    "group": "min",
+    "brand": "roadlab",
+    "es": [
+      "DrillStone RoadLab",
+      "Análisis de acarreo",
+      "¿Qué tramo de la vía conviene inspeccionar primero?",
+      "Diseñé un visor 3D que combina topografía, ciclos de acarreo y demoras. Comparar flotas y recorridos permite localizar dónde se pierde tiempo y plantear una inspección.",
+      "El análisis identifica puntos que requieren revisión en campo. Las diferencias observadas pueden tener varias causas.",
+      "Visor de diagnóstico"
+    ],
+    "en": [
+      "DrillStone RoadLab",
+      "Haulage analysis",
+      "Which section of a haul road should be inspected first?",
+      "I designed a 3D viewer that combines terrain, haul cycles and delays. Comparing fleets and routes helps locate time losses and focus field inspections.",
+      "The analysis flags sections for field review. Several factors can account for a difference in travel time.",
+      "Diagnostic viewer"
+    ],
+    "screens": [
+      {
+        "file": "roadlab-terreno.png",
+        "width": 1480,
+        "height": 762,
+        "es": [
+          "Vías en 3D",
+          "Red de acarreo sobre el modelo del tajo en el tablero de demostración de DrillStone RoadLab."
+        ],
+        "en": [
+          "3D roads",
+          "Haul roads on a 3D pit model in the DrillStone RoadLab demo dashboard."
+        ]
+      },
+      {
+        "file": "roadlab-tramos.png",
+        "width": 1480,
+        "height": 532,
+        "es": [
+          "Impacto por tramo",
+          "El tablero compara el impacto económico por tramo en un escenario de demostración."
+        ],
+        "en": [
+          "Segment costs",
+          "The dashboard compares the economic impact of each road segment in a demo scenario."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "matrix",
+    "tools": [
+      "React Native",
+      "Expo",
+      "Node.js",
+      "NodeODM",
+      "Three.js",
+      "Leaflet"
+    ],
+    "group": "web",
+    "es": [
+      "DS MATRIX",
+      "Fotogrametría",
+      "De la planificación de una captura a la inspección de una malla 3D.",
+      "Diseñé un prototipo móvil para planificar capturas con dron, revisar imágenes y explorar modelos texturizados. El mapa y el visor permiten cambiar de escala y punto de vista.",
+      "El visor se probó localmente en el navegador con tres mallas previamente procesadas en NodeODM.",
+      "Prototipo móvil y visor web"
+    ],
+    "en": [
+      "DS MATRIX",
+      "Photogrammetry",
+      "From planning an image survey to inspecting a 3D mesh.",
+      "I designed a mobile prototype for planning drone image capture, checking imagery and exploring textured models. The map and viewer support changes in scale and viewpoint.",
+      "The viewer was tested locally in a browser with three meshes previously processed in NodeODM.",
+      "Mobile prototype and web viewer"
+    ],
+    "screens": [
+      {
+        "file": "matrix-cantera.png",
+        "width": 1440,
+        "height": 1000,
+        "es": [
+          "Cantera 3D",
+          "Malla de una cantera de ejemplo en el visor web de DS MATRIX, con procesamiento simulado."
+        ],
+        "en": [
+          "3D quarry",
+          "Sample quarry mesh in the DS MATRIX web viewer using simulated processing."
+        ]
+      },
+      {
+        "file": "matrix-movil.png",
+        "width": 390,
+        "height": 844,
+        "es": [
+          "Visor móvil",
+          "Malla texturizada de una muestra pública de NodeODM en el visor móvil."
+        ],
+        "en": [
+          "Mobile viewer",
+          "A textured mesh from a public NodeODM sample in the mobile viewer."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "cris",
+    "tools": [
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "HTTPX",
+      "Azure OpenAI"
+    ],
+    "group": "min",
+    "es": [
+      "CRIS",
+      "Asistente de operaciones",
+      "Consultas por voz o texto con acceso a la fuente de cada indicador.",
+      "Desarrollé un asistente para consultar indicadores de operación minera. CRIS busca los resultados, identifica la fuente y conserva los datos en modo de solo lectura.",
+      "La API valida lo que solicita el asistente. El código incluye un adaptador para Azure OpenAI y mantiene los cálculos en el sistema de análisis.",
+      "Asistente de consulta"
+    ],
+    "en": [
+      "CRIS",
+      "Operations assistant",
+      "Voice and text queries with a source for each operating metric.",
+      "I built an assistant for querying mining indicators. CRIS retrieves results, identifies their sources and keeps the underlying data read-only.",
+      "The API validates requests. The code includes an Azure OpenAI adapter and leaves calculations to the analytics system.",
+      "Query assistant"
+    ],
+    "screens": [
+      {
+        "file": "cris-turno.png",
+        "width": 1410,
+        "height": 844,
+        "es": [
+          "Turno",
+          "Consulta de producción en CRIS con datos simulados del turno y las fuentes de la respuesta."
+        ],
+        "en": [
+          "Shift",
+          "CRIS answers a shift production question using simulated data and shows the sources behind the answer."
+        ]
+      },
+      {
+        "file": "cris-prioridades.png",
+        "width": 1410,
+        "height": 883,
+        "es": [
+          "Tramos críticos",
+          "CRIS explica qué tramo inspeccionar primero a partir de un escenario de prueba."
+        ],
+        "en": [
+          "Priority segments",
+          "CRIS explains which road segment to inspect first in a test scenario."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "champsme",
+    "tools": [
+      "Python",
+      "Pydantic",
+      "PyYAML",
+      "Typer",
+      "Rich",
+      "pytest"
+    ],
+    "group": "min",
+    "es": [
+      "CHAMPSME · Allin Kaq",
+      "Exploración",
+      "Detectar duplicados antes de reconstruir la trayectoria de un sondaje.",
+      "Automaticé el control de calidad de las tablas de exploración en el caso conceptual Allin Kaq. El programa identifica registros duplicados y errores que pueden alterar la trayectoria.",
+      "A partir de las mediciones de orientación reconstruí los sondajes con el método de mínima curvatura. La herramienta se ejecuta desde la línea de comandos.",
+      "Flujo de validación de datos"
+    ],
+    "en": [
+      "CHAMPSME · Allin Kaq",
+      "Exploration",
+      "Detect duplicates before reconstructing a drillhole path.",
+      "I automated checks on exploration tables for the conceptual Allin Kaq case. The program flags duplicate records and errors that could distort the trajectory.",
+      "I used survey measurements and the minimum curvature method to reconstruct the drillhole paths. The tool runs from a command line.",
+      "Data validation workflow"
+    ],
+    "screens": [
+      {
+        "file": "champsme-geometria.png",
+        "width": 2750,
+        "height": 1870,
+        "es": [
+          "Modelo 3D",
+          "Modelo conceptual preliminar de la veta V1 y los lentes de brecha de Allin Kaq en coordenadas locales."
+        ],
+        "en": [
+          "3D model",
+          "Preliminary 3D model of the V1 vein and breccia lenses at Allin Kaq in local coordinates."
+        ]
+      },
+      {
+        "file": "champsme-consola.png",
+        "width": 1424,
+        "height": 1014,
+        "es": [
+          "Consola",
+          "Estado de CHAMPSME tras la ingesta, el control de calidad y el cálculo de la trayectoria de un sondaje de prueba."
+        ],
+        "en": [
+          "Console",
+          "CHAMPSME status after data intake, quality checks and a trajectory calculation for a test drillhole."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "genex",
+    "tools": [
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "openpyxl",
+      "python-docx",
+      "ReportLab"
+    ],
+    "group": "edu",
+    "es": [
+      "GENEX Engine",
+      "Evaluación académica",
+      "Un caso distinto por estudiante y una solución comprobable.",
+      "Diseñé las evaluaciones de Gestión y Planeamiento de Minado. GENEX genera casos individuales, comprueba los resultados y permite reservar un turno de examen.",
+      "La generación de documentos combina plantillas de Excel, Word y PDF. La revisión de resultados se realiza antes de entregar cada caso.",
+      "Motor de evaluaciones"
+    ],
+    "en": [
+      "GENEX Engine",
+      "Academic assessment",
+      "Individual assignments with solutions that can be checked.",
+      "I designed assessments for mining management and planning. GENEX creates individual cases, checks results and manages exam reservations.",
+      "The document workflow combines Excel, Word and PDF templates. Results are checked before each case is issued.",
+      "Assessment engine"
+    ],
+    "screens": [
+      {
+        "file": "genex-reserva.png",
+        "width": 1440,
+        "height": 900,
+        "es": [
+          "Reserva",
+          "En GENEX, una matrícula ficticia permite elegir un ejercicio para el turno reservado."
+        ],
+        "en": [
+          "Booking",
+          "A test registration in GENEX shows the exercise choices for a reserved exam slot."
+        ]
+      },
+      {
+        "file": "genex-entrega.png",
+        "width": 1440,
+        "height": 900,
+        "es": [
+          "Entrega",
+          "Comprobante de una entrega de prueba con el registro de la hoja de cálculo y el informe."
+        ],
+        "en": [
+          "Submission",
+          "A test submission receipt lists the spreadsheet and written report."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "control",
+    "tools": [
+      "TypeScript",
+      "React Native",
+      "Expo",
+      "Python",
+      "FastAPI",
+      "SQLite"
+    ],
+    "group": "min",
+    "brand": "roadlab",
+    "es": [
+      "DrillStone Road Control",
+      "Inspección de vías",
+      "Priorizar mantenimiento con el impacto operativo y el costo a la vista.",
+      "Creé una aplicación móvil para registrar inspecciones de vías de acarreo y comparar las intervenciones pendientes. La prioridad incorpora el impacto operativo y el costo estimado.",
+      "El cliente móvil se conecta a una API de Python. SQLite es una de las opciones de almacenamiento para el registro de inspecciones.",
+      "Aplicación móvil"
+    ],
+    "en": [
+      "DrillStone Road Control",
+      "Road inspections",
+      "Prioritize maintenance with both operating impact and cost in view.",
+      "I built a mobile app to record haul road inspections and compare pending work. The priority calculation considers operational impact and estimated intervention cost.",
+      "The mobile client connects to a Python API. SQLite is one storage option for inspection records.",
+      "Mobile application"
+    ],
+    "screens": [
+      {
+        "file": "road-control-tablero.png",
+        "width": 1368,
+        "height": 572,
+        "es": [
+          "Prioridades",
+          "Mapa de pérdida de velocidad y valor en un escenario de demostración de Road Control."
+        ],
+        "en": [
+          "Priorities",
+          "Road Control maps speed and value losses in a demo scenario."
+        ]
+      },
+      {
+        "file": "road-control-campo.png",
+        "width": 390,
+        "height": 844,
+        "es": [
+          "Inspección",
+          "Registro móvil del estado de la superficie de una rampa en una inspección de prueba."
+        ],
+        "en": [
+          "Inspection",
+          "Mobile form for recording ramp surface conditions during a test inspection."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "seguridad",
+    "tools": [
+      "Python",
+      "SQLite",
+      "Tkinter",
+      "Java",
+      "IntelliJ Platform",
+      "PyCharm"
+    ],
+    "group": "edu",
+    "es": [
+      "Kai Security Py",
+      "Programación en el aula",
+      "Recuperar un examen interrumpido y revisar la entrega con una rúbrica.",
+      "Desarrollé un prototipo local para supervisar evaluaciones de programación. El docente puede recuperar una sesión interrumpida y revisar el resultado de la calificación automática.",
+      "El prototipo combina un complemento para PyCharm con una aplicación docente y rúbricas de evaluación. La revisión final queda en manos del profesor.",
+      "Prototipo local"
+    ],
+    "en": [
+      "Kai Security Py",
+      "Programming education",
+      "Resume an interrupted exam and review the work with a rubric.",
+      "I developed a local prototype for supervised coding assessments. The teacher can restore an interrupted session and review the automated score.",
+      "The prototype combines a PyCharm plugin with a teacher application and grading rubrics. Teachers make the final assessment.",
+      "Local prototype"
+    ],
+    "screens": [
+      {
+        "file": "kai-security-catalogo.png",
+        "width": 1480,
+        "height": 875,
+        "es": [
+          "Cursos",
+          "Catálogo docente de Kai Security Py con dos cursos de ejemplo."
+        ],
+        "en": [
+          "Courses",
+          "Kai Security Py instructor catalogue with two sample courses."
+        ]
+      },
+      {
+        "file": "kai-security-rubrica.png",
+        "width": 1480,
+        "height": 875,
+        "es": [
+          "Rúbrica",
+          "Preparación de una pregunta de Python y sus criterios de evaluación en un catálogo de prueba."
+        ],
+        "en": [
+          "Rubric",
+          "Preparing a Python question and its grading criteria in a test catalogue."
+        ]
+      }
+    ]
+  },
+  {
+    "key": "duro",
+    "tools": [
+      "Python",
+      "NumPy",
+      "SciPy",
+      "SoundFile",
+      "React",
+      "TypeScript",
+      "Vite"
+    ],
+    "group": "web",
+    "es": [
+      "D.U.R.O. Audio Pro",
+      "Audio digital",
+      "Comparar interpretaciones de una misma frase antes de mezclar la voz.",
+      "Desarrollé una cabina de grabación para comparar tomas vocales frase por frase. Permite medir ruido y detectar saturación antes de seleccionar la interpretación.",
+      "La interfaz en React organiza la escucha y la selección de tomas. El procesamiento de señal en Python prepara la mezcla para exportarla.",
+      "Estudio de grabación local"
+    ],
+    "en": [
+      "D.U.R.O. Audio Pro",
+      "Digital audio",
+      "Compare different takes of the same phrase before mixing vocals.",
+      "I built a recording workspace to compare vocal takes phrase by phrase. It measures noise and identifies clipping before a performance is selected.",
+      "The React interface supports listening and selection. Python signal processing prepares the final mix for export.",
+      "Local recording studio"
+    ],
+    "screens": [
+      {
+        "file": "duro-produccion.png",
+        "width": 1512,
+        "height": 960,
+        "es": [
+          "Producción",
+          "Edición multipista de Pródigo con las formas de onda, los arreglos y el mezclador de D.U.R.O."
+        ],
+        "en": [
+          "Production",
+          "Multitrack editing of Pródigo with waveforms, arrangements and the D.U.R.O. mixer."
+        ]
+      },
+      {
+        "file": "duro-cabina.png",
+        "width": 1024,
+        "height": 825,
+        "es": [
+          "Cabina vocal",
+          "Selección de un fragmento de Pródigo para grabar y comparar tomas en la cabina vocal."
+        ],
+        "en": [
+          "Vocal booth",
+          "Selecting a passage of Pródigo to record and compare takes in the vocal booth."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250">
+<defs>
+<linearGradient id="cloud" x2=".8" y2="1"><stop stop-color="#21d9ff" offset="0.00"/><stop stop-color="#1882ed" offset="0.50"/><stop stop-color="#114ecd" offset="1.00"/></linearGradient>
+<linearGradient id="edge" x2=".8" y2="1"><stop stop-color="#0fbccb" offset="0.00"/><stop stop-color="#0047a9" offset="1.00"/></linearGradient>
+</defs>
+<g stroke="#2474cf" fill="none" opacity=".54" stroke-width="2">
+ <path d="M20 96h195l28 28h70M150 180h58l32-32h105M92 66h139l57 36h46M465 166h82l40-40h53M486 66h59l38-38h57"/>
+ <circle cx="231" cy="66" r="5"/><circle cx="587" cy="126" r="5"/><circle cx="208" cy="180" r="5"/>
+</g>
+<g transform="translate(280 6)">
+ <path d="M58 189C-4 189-13 102 52 93C53 20 156-11 191 64C233 57 252 88 250 111C298 130 274 189 239 189Z" fill="url(#edge)"/>
+ <path d="M53 177C-10 177-19 90 46 81C47 8 150-23 185 52C227 45 246 76 244 99C292 118 268 177 233 177Z" fill="url(#cloud)" stroke="white" stroke-width="3"/>
+ <g stroke="#d8feff" stroke-width="3" stroke-linejoin="round">
+  <path fill="none" d="M54 127 105 63l41 41 43-16 30 45-73-29-43 38-49-15m51-64 84 25-86 54 2-79"/>
+  <g fill="#6df5fb"><circle cx="54" cy="127" r="7"/><circle cx="105" cy="63" r="10"/><circle cx="146" cy="104" r="13"/><circle cx="189" cy="88" r="9"/><circle cx="219" cy="133" r="7"/><circle cx="103" cy="142" r="8"/></g>
+ </g>
+</g>
+<path d="M524 17l5 17 17 5-17 5-5 17-5-17-17-5 17-5z" fill="#fff"/>
+</svg>
