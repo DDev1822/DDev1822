@@ -625,6 +625,12 @@ dialog .gallery .screen .cover{max-height:38vh;max-height:38dvh}
 /* Preserve chart axes and the original aspect ratio of mobile screens. */
 [data-dialog="tailingslab"] .preview{object-position:center 42%}
 [data-dialog="flujo"] .preview{object-fit:contain;object-position:center;background:white}
+.card:has(.quick-play){position:relative}
+.card>a[data-dialog="tailingslab"]{padding-bottom:3.75rem}
+.card .quick-play{position:absolute;bottom:1rem;left:1.35rem;right:1.35rem}
+.quick-play a{display:flex;align-items:center;justify-content:space-between;gap:.65rem;min-height:44px;background:#00675f;color:white;padding:.6rem 1rem;border-radius:.6rem;font-size:.9rem;font-weight:630}
+.quick-play a:hover{background:#094448}
+[data-dialog="interiores"] .preview{object-position:center 54%}
 [data-dialog="matrix"] .preview{object-position:center 73%}
 [data-dialog="champsme"] .preview{object-position:center;transform:scale(1.18)}
 [data-dialog="control"] .preview{object-fit:contain;object-position:center;background:#0d1d1b}

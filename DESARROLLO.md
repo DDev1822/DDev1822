@@ -28,7 +28,11 @@ Los archivos HTML y Markdown ya están generados. Los textos de la biografía y 
 
 La barra permanece visible al desplazarse. El símbolo de DrillStone y **DS DeepDev (DDev1822)** llevan al inicio. La plantilla común de `generar.py` coloca el identificador debajo del nombre hasta 550 px y entre 811 y 1159 px. Así deja sitio a los enlaces cuando aparece la navegación horizontal. En pantallas pequeñas, el botón de menú despliega los enlaces y Escape vuelve al botón. Cada sección conserva espacio para la barra cuando se abre mediante un enlace directo.
 
-Los [14 proyectos](docs/index.html?proyectos=todos#proyectos) incluyen dos vistas cada uno. Elige una y pulsa **Ampliar** para abrir el original. Las pantallas verticales mantienen sus proporciones. Con JavaScript desactivado, las [fichas estáticas](docs/casos.html) muestran ambas vistas.
+Los [15 proyectos](docs/index.html?proyectos=todos#proyectos) incluyen dos vistas cada uno. Elige una y pulsa **Ampliar** para abrir el original. Las pantallas verticales mantienen sus proporciones. Con JavaScript desactivado, las [fichas estáticas](docs/casos.html) muestran ambas vistas.
+
+El [simulador de DS TailingsLab](docs/tailingslab.html#simulador) permite ajustar la mezcla, la ruta, la capacidad, el agua y la tasa real. El cálculo local compara 42 planes con datos sintéticos de la demostración. Usa las tablas de resultados de `tailings-model.js` y el dibujo de `tailings-mine.js`. La descarga CSV se crea en el navegador. Si la base es inviable, la diferencia económica es teórica.
+
+[DS MATRIX · Interiores 3D](docs/casos.html#interiores) documenta un flujo de fotogrametría sobre Linux con WSL 2, Python y Docker. Las dos capturas proceden de un ensayo con imágenes sintéticas.
 
 La ficha de [DS TailingsLab](docs/tailingslab.html) y su [versión en inglés](docs/en/tailingslab.html) comparan tres capacidades con una tasa del 10 %. La [comparación de tasas](docs/tailingslab.html#tasa) fija la capacidad en 68.000 m³ y el agua en 34.000 m³. Para cada tasa se compara el mejor plan viable de cada ruta con la misma mezcla base del 40 % de A con remanejo. Los importes son sintéticos, consideran una sola obra y se redondean al final. Ambas comparaciones funcionan sin JavaScript.
 
@@ -64,7 +68,7 @@ El conjunto tiene 24 × 20 coordenadas y emplea porcentajes de cobre. Los datos 
 
 ## Recursos
 
-El sitio utiliza la familia Inter con [licencia SIL Open Font License](docs/recursos/Inter-LICENSE.txt). Las 28 imágenes de producto se muestran completas en las fichas. Las ilustraciones SVG se conservan como respaldo. Los signos de DrillStone y DrillStone RoadLab identifican los proyectos de la marca.
+El sitio utiliza la familia Inter con [licencia SIL Open Font License](docs/recursos/Inter-LICENSE.txt). Las 30 imágenes de producto se muestran completas en las fichas. Las ilustraciones SVG se conservan como respaldo. Los signos de DrillStone y DrillStone RoadLab identifican los proyectos de la marca.
 
 ## Perfil académico y fondos
 

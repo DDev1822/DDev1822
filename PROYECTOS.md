@@ -78,7 +78,21 @@ Con 68.000 m³ de capacidad, 28 planes cumplen ambos límites. Al subir la tasa 
 
 `JavaScript` · `Canvas 2D` · `SVG` · `HTML` · `CSS` · `CSV` · `JSON`
 
-[Comparar escenarios](https://ddev1822.github.io/DDev1822/tailingslab.html)
+[Probar simulador](https://ddev1822.github.io/DDev1822/tailingslab.html#simulador) · [Comparar escenarios](https://ddev1822.github.io/DDev1822/tailingslab.html#escenarios)
+
+## DS MATRIX · Interiores 3D
+
+**Fotogrametría en Linux** · Ensayo local con imágenes sintéticas
+
+[![Corte frontal de la sala sintética en el visor de DS MATRIX, con 72 vistas alineadas y ocho texturas.](docs/recursos/productos/interiores-sala.png)](docs/recursos/productos/interiores-sala.png)
+
+[Sala 3D](docs/recursos/productos/interiores-sala.png) · [Revisión de fotos](docs/recursos/productos/interiores-lote.png)
+
+Desarrollé un flujo local para planificar la captura, revisar las fotos y explorar la malla en 3D. En Linux con WSL 2, un servicio en Python coordina el procesamiento con NodeODM en Docker. La GPU busca coincidencias entre imágenes y la CPU comprueba la geometría con OpenSfM.
+
+En una prueba sin conexión, el sistema alineó las 72 vistas de una sala sintética. El visor abrió una malla de 462.319 triángulos con ocho texturas. El corte frontal permite inspeccionar el interior y detectar huecos en la reconstrucción.
+
+`Linux` · `Python` · `Docker` · `WSL 2` · `NodeODM` · `OpenSfM` · `JavaScript` · `WebGL`
 
 ## MFV–LUJO
 

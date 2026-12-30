@@ -106,6 +106,7 @@ UPN awarded me two INNOVA recognitions and Teaching Excellence in 2026. I receiv
     line2=tr("Aporte","Contribution")
     line3=tr("Herramientas","Tools")
     sample={
+        "interiores":tr("Integré el procesamiento local de fotos en Linux con un visor 3D. El ensayo alineó las 72 vistas de una sala sintética.","Integrated local image processing on Linux with a 3D viewer. The test aligned all 72 views of a synthetic room."),
         "tailingslab":tr("Desarrollé un piloto que compara 42 planes de mezcla y cierre con límites de agua y espacio para relaves. Los datos son sintéticos.","Built a pilot comparing 42 blending and closure plans under freshwater and tailings storage limits using synthetic data."),
         "simulador":tr("Integré seis fases de minado en un visor 3D para evaluar escenarios económicos.","Integrated six mining phases in a 3D viewer for economic scenario analysis."),
         "observatorio":tr("Publiqué un [mapa con doce casos](https://ddev1822.github.io/Conflictos_Mineros/) y sus fuentes documentales.","Published a [map of twelve cases](https://ddev1822.github.io/Conflictos_Mineros/) with documentary sources."),
@@ -124,13 +125,15 @@ UPN awarded me two INNOVA recognitions and Teaching Excellence in 2026. I receiv
         if k in sample:
             name=shortnames.get(k,title)
             if detail_url:
-                name=f'[{name}]({detail_url})'
+                name=f'[{name}]({detail_url}#simulador)'
+            if k=="interiores":
+                name=f'[{name}]({site+tr("casos.html","en/projects.html")}#interiores)' if link_pages else name
             if k in ('observatorio','planmin'):
                 name=f'[{name}]({p["links"][-1][2]})'
             shown.append("| "+name+" | "+sample[k]+" | "+", ".join(stack[:3])+" |")
         links=' · '.join(f"[{tr(a,b)}]({dest})" for a,b,dest in p.get('links',[]))
         if detail_url:
-            links=" · ".join(filter(None,[links,f"[{tr('Comparar escenarios','Compare scenarios')}]({detail_url})"]))
+            links=" · ".join(filter(None,[links,f"[{tr('Probar simulador','Try simulator')}]({detail_url}#simulador)",f"[{tr('Comparar escenarios','Compare scenarios')}]({detail_url}#escenarios)"]))
         media=""
         if p.get("screens"):
             screen=p["screens"][0]

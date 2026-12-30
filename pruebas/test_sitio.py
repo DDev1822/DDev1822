@@ -64,7 +64,7 @@ class SiteTests(unittest.TestCase):
 
     def test_project_catalogue(self):
         ids = [p["key"] for p in PROJECTS]
-        self.assertEqual(len(ids), 14)
+        self.assertEqual(len(ids), 15)
         self.assertEqual(len(set(ids)), len(ids))
         for lang, folder, cases, md in (("es", DOCS, "casos.html", "PROYECTOS.md"),
                                          ("en", DOCS/"en", "projects.html", "PROJECTS.md")):
@@ -96,6 +96,25 @@ class SiteTests(unittest.TestCase):
             for capacity in [68000, 66000, 58000]:
                 self.assertIn(f'for="cap-{capacity}"', page)
                 self.assertIn(f'id="plan-{capacity}"', page)
+
+    def test_tailingslab_simulator_and_linux_project(self):
+        project = next(p for p in PROJECTS if p["key"] == "interiores")
+        self.assertTrue({"Linux", "Python", "Docker", "WSL 2", "NodeODM"} <= set(project["tools"]))
+        for folder, catalog in [(DOCS, "casos.html"), (DOCS / "en", "projects.html")]:
+            demo = (folder / "tailingslab.html").read_text(encoding="utf8")
+            home = (folder / "index.html").read_text(encoding="utf8")
+            cases = (folder / catalog).read_text(encoding="utf8")
+            self.assertIn('id="interiores"', cases)
+            self.assertIn('data-dialog="interiores"', home)
+            self.assertIn('class="quick-play"><a href="tailingslab.html#simulador"', home)
+            self.assertIn('href="tailingslab.html#simulador"', cases)
+            for key in ("simulador", "lab-mine", "lab-chart", "lab-use", "lab-reset", "lab-csv",
+                        "lab-direct", "lab-rehandle", "lab-review"):
+                self.assertEqual(demo.count(f'id="{key}"'), 1)
+            for key, bounds in [("mix", (0, 100, 5, 40)), ("capacity", (58000, 74000, 500, 68000)),
+                                ("water", (24000, 40000, 500, 34000)), ("rate", (0, 20, 1, 10))]:
+                low, high, step, default = bounds
+                self.assertIn(f'id="lab-{key}" min="{low}" max="{high}" step="{step}" value="{default}"', demo)
 
     def test_tailingslab_rates(self):
         # Simulated changes versus the same 40% A reference at each rate, in USD.

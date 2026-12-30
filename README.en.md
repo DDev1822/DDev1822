@@ -12,7 +12,8 @@ I’m **Danny Daniel Valderrama Gutiérrez**, a mining engineer and university l
 | GÉNESIS · DS LearnLab | I lead the development of a mining education platform. We tested assessments locally with synthetic data. | Python, JavaScript, SQLite |
 | [Mining Observatory](https://github.com/DDev1822/Conflictos_Mineros) | Published a [map of twelve cases](https://ddev1822.github.io/Conflictos_Mineros/) with documentary sources. | TypeScript, Next.js, React |
 | [PlanMinUPN](https://github.com/DDev1822/PlanMinUPN) | Coached five teams writing exploration algorithms. Earned **2nd place in DOCENTEMENTE**. | Python, PyCharm, Git |
-| [DS TailingsLab](https://ddev1822.github.io/DDev1822/en/tailingslab.html) | Built a pilot comparing 42 blending and closure plans under freshwater and tailings storage limits using synthetic data. | JavaScript, Canvas 2D, SVG |
+| [DS TailingsLab](https://ddev1822.github.io/DDev1822/en/tailingslab.html#simulador) | Built a pilot comparing 42 blending and closure plans under freshwater and tailings storage limits using synthetic data. | JavaScript, Canvas 2D, SVG |
+| [DS MATRIX · Interiores 3D](https://ddev1822.github.io/DDev1822/en/projects.html#interiores) | Integrated local image processing on Linux with a 3D viewer. The test aligned all 72 views of a synthetic room. | Linux, Python, Docker |
 | MFV–LUJO | Compared eight extraction schedules under a shared set of feasibility constraints. | Python, NumPy, pandas |
 
 **[See tools and scope for every project →](PROJECTS.md)**

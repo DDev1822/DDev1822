@@ -1,6 +1,7 @@
 """Ficha pública del piloto con resultados sintéticos precalculados."""
 from decimal import Decimal
 from html import escape as h
+from simulador import simulator
 
 
 def overview(project, lang, static, icon):
@@ -75,12 +76,14 @@ def overview(project, lang, static, icon):
           <h1>{name}<span>.</span></h1>
           <h2>{question}</h2>
           <p>{description}</p>
-          <div class="tl-actions"><a class="primary" href="#escenarios">{compare} {icon('down')}</a>
+          <div class="tl-actions"><a class="primary" href="#simulador">{tr("Probar simulador", "Try simulator")} {icon('down')}</a>
+            <a class="tl-more" href="#escenarios">{compare} {icon('down')}</a>
             <span>{state}</span></div>
         </div>
         {mine}
       </div>
     </section>
+    {simulator(tr, icon)}
     <section class="wrap tl-grid" id="escenarios" aria-labelledby="tl-compare">
       <div>
         <p class="meta">{tr("Capacidad del depósito · Tasa fija del 10 %", "Storage capacity · Fixed rate of 10%")}</p>

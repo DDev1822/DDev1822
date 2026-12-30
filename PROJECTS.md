@@ -78,7 +78,21 @@ At 68,000 m³ of storage, 28 plans meet both limits. Raising the real discount r
 
 `JavaScript` · `Canvas 2D` · `SVG` · `HTML` · `CSS` · `CSV` · `JSON`
 
-[Compare scenarios](https://ddev1822.github.io/DDev1822/en/tailingslab.html)
+[Try simulator](https://ddev1822.github.io/DDev1822/en/tailingslab.html#simulador) · [Compare scenarios](https://ddev1822.github.io/DDev1822/en/tailingslab.html#escenarios)
+
+## DS MATRIX · Interiores 3D
+
+**Photogrammetry on Linux** · Local test with synthetic images
+
+[![Clipped view of the synthetic room in DS MATRIX, with 72 aligned images and eight textures.](docs/recursos/productos/interiores-sala.png)](docs/recursos/productos/interiores-sala.png)
+
+[3D room](docs/recursos/productos/interiores-sala.png) · [Photo review](docs/recursos/productos/interiores-lote.png)
+
+I built a local workflow to plan a capture, review photos and explore the resulting 3D mesh. On Linux under WSL 2, a Python service coordinates NodeODM in Docker. The GPU finds image matches and the CPU checks their geometry with OpenSfM.
+
+In an offline test, the system aligned all 72 views of a synthetic room. The viewer loaded a mesh with 462,319 triangles and eight textures. A front clipping plane lets you inspect the interior and identify gaps in the reconstruction.
+
+`Linux` · `Python` · `Docker` · `WSL 2` · `NodeODM` · `OpenSfM` · `JavaScript` · `WebGL`
 
 ## MFV–LUJO
 

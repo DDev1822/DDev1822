@@ -299,6 +299,64 @@
     ]
   },
   {
+    "key": "interiores",
+    "tools": [
+      "Linux",
+      "Python",
+      "Docker",
+      "WSL 2",
+      "NodeODM",
+      "OpenSfM",
+      "JavaScript",
+      "WebGL"
+    ],
+    "group": "web",
+    "es": [
+      "DS MATRIX · Interiores 3D",
+      "Fotogrametría en Linux",
+      "¿Cómo reconstruir una habitación con fotos tomadas a pie, sin depender del GPS?",
+      "Desarrollé un flujo local para planificar la captura, revisar las fotos y explorar la malla en 3D. En Linux con WSL 2, un servicio en Python coordina el procesamiento con NodeODM en Docker. La GPU busca coincidencias entre imágenes y la CPU comprueba la geometría con OpenSfM.",
+      "En una prueba sin conexión, el sistema alineó las 72 vistas de una sala sintética. El visor abrió una malla de 462.319 triángulos con ocho texturas. El corte frontal permite inspeccionar el interior y detectar huecos en la reconstrucción.",
+      "Ensayo local con imágenes sintéticas"
+    ],
+    "en": [
+      "DS MATRIX · Interiores 3D",
+      "Photogrammetry on Linux",
+      "How can you reconstruct a room from photos taken on foot without relying on GPS?",
+      "I built a local workflow to plan a capture, review photos and explore the resulting 3D mesh. On Linux under WSL 2, a Python service coordinates NodeODM in Docker. The GPU finds image matches and the CPU checks their geometry with OpenSfM.",
+      "In an offline test, the system aligned all 72 views of a synthetic room. The viewer loaded a mesh with 462,319 triangles and eight textures. A front clipping plane lets you inspect the interior and identify gaps in the reconstruction.",
+      "Local test with synthetic images"
+    ],
+    "screens": [
+      {
+        "file": "interiores-sala.png",
+        "width": 1440,
+        "height": 1051,
+        "es": [
+          "Sala 3D",
+          "Corte frontal de la sala sintética en el visor de DS MATRIX, con 72 vistas alineadas y ocho texturas."
+        ],
+        "en": [
+          "3D room",
+          "Clipped view of the synthetic room in DS MATRIX, with 72 aligned images and eight textures."
+        ]
+      },
+      {
+        "file": "interiores-lote.png",
+        "width": 1440,
+        "height": 1179,
+        "es": [
+          "Revisión de fotos",
+          "Selección local de 72 imágenes sintéticas para el procesamiento en NodeODM, con dos archivos omitidos."
+        ],
+        "en": [
+          "Photo review",
+          "Local review of 72 synthetic images for processing in NodeODM, with two files omitted."
+        ]
+      }
+    ]
+  },
+  {
     "key": "flujo",
     "tools": [
       "Python",

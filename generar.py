@@ -65,7 +65,7 @@ def generate(lang):
     role=tr("Ingeniero de Minas y docente universitario","Mining engineer and university lecturer")
     title=tr("Danny Valderrama · Minería, software y docencia","Danny Valderrama · Mining, software and teaching")
     desc=tr("Portafolio y CV de Danny Daniel Valderrama Gutiérrez. Proyectos de minería, Python, desarrollo full-stack e IA, certificaciones y premios de docencia en la UPN.","Danny Daniel Valderrama Gutiérrez’s portfolio and CV. Mining, Python, full-stack development, AI, certifications and teaching awards at UPN.")
-    cats={"all":tr("Todos","All"),"min":tr("Minería","Mining"),"edu":tr("Educación","Education"),"web":tr("Mapas y audio","Maps & audio")}
+    cats={"all":tr("Todos","All"),"min":tr("Minería","Mining"),"edu":tr("Educación","Education"),"web":tr("Mapas, 3D y audio","Maps, 3D & audio")}
     def header(sub=False, alternate=""):
         prefix="index.html" if sub else ""
         nav=f"""<a href="#proyectos">{tr("Proyectos","Projects")}</a>
@@ -105,6 +105,10 @@ def generate(lang):
             canonical=site+tr("","en/")+alternate
             image=feature["screens"][0]
             extra=f'''<link rel="stylesheet" href="{static}tailingslab.css">
+<link rel="stylesheet" href="{static}tailings-lab.css">
+<script src="{static}tailings-model.js" defer></script>
+<script src="{static}tailings-mine.js" defer></script>
+<script src="{static}tailings-lab.js" defer></script>
 <link rel="canonical" href="{canonical}">
 <link rel="alternate" hreflang="es" href="{site}{alternate}">
 <link rel="alternate" hreflang="en" href="{site}en/{alternate}">
@@ -169,7 +173,8 @@ def generate(lang):
         tool_list=''.join(f"<li>{h(i)}</li>" for i in tools(p,lang))
         links=''.join(f'<a class="secondary" href="{h(url)}">{tr(a,b)} {icon("out")}</a>' for a,b,url in p.get("links",[]))
         if p.get("page"):
-            links+=f'<a class="primary" href="{p["page"]}">{tr("Comparar escenarios","Compare scenarios")} {icon("right")}</a>'
+            links+=f'<a class="primary" href="{p["page"]}#simulador">{tr("Probar simulador","Try simulator")} {icon("right")}</a>'
+            links+=f'<a class="secondary" href="{p["page"]}">{tr("Ver ficha completa","Full project overview")} {icon("right")}</a>'
         brand=f'<img class="case-logo" src="{static}roadlab.png" alt="DrillStone RoadLab" width="164" height="61">' if p.get("brand") else ""
         return f"""<article class="story" id="{k}">
         {visual(p)}
@@ -185,13 +190,17 @@ def generate(lang):
         if k in ("cris","genesis","simulador","planmin"):
             keywords+=" IA AI inteligencia artificial artificial intelligence"
         public=tr("Mapa público","Public map") if k=="observatorio" else tr("Plantilla pública","Public template") if k=="planmin" else ""
+        quick=""
+        if k=="tailingslab":
+            quick=f'<div class="quick-play"><a href="{p["page"]}#simulador">{tr("Probar simulador","Try simulator")} {icon("right")}</a></div>'
+            keywords+=" simulador interactivo interactive simulator"
         chip=f'<span class="public">{public}</span>' if public else ""
         return f"""<article data-group="{p['group']}" data-search="{h(keywords)}" class="card">
         <a href="{p.get('page',cases+'#'+k)}" data-dialog="{k}" aria-label="{tr('Ver proyecto','View project')} · {h(name)}">
         <div class="illus">{visual(p,card=True)}</div>
         <div class="snippet"><div class="project-topic"><div class="meta">{h(topic)}</div>{chip}</div>
         <h3>{h(name)}{icon("out")}</h3>
-        <p>{h(q)}</p><div class="tech">{h(' · '.join(tools(p,lang)[:3]))}</div></div></a></article>"""
+        <p>{h(q)}</p><div class="tech">{h(' · '.join(tools(p,lang)[:3]))}</div></div></a>{quick}</article>"""
     cases_text=tr("Proyectos y herramientas","Projects and tools")
     pilot=next(p for p in projects if p["key"]=="tailingslab")
     save(dest/pilot["page"], page(overview(pilot, lang, static, icon),pilot[lang][0],feature=pilot))

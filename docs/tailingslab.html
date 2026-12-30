@@ -12,6 +12,10 @@
 <link rel="stylesheet" href="recursos/estilo.css">
 <noscript><style>.plot,.mix,.toolbar,.burger,#ayuda{display:none!important}.home nav{display:flex;flex-wrap:wrap;position:static;box-shadow:none}@media(max-width:810px){:root{--bar-h:154px}.bar{flex-wrap:wrap;height:auto;padding:12px 0}.home nav{order:5;flex-basis:100%;padding:0;gap:16px}.home nav a{font-size:14px;padding:4px 0}}</style></noscript>
 <link rel="stylesheet" href="recursos/tailingslab.css">
+<link rel="stylesheet" href="recursos/tailings-lab.css">
+<script src="recursos/tailings-model.js" defer></script>
+<script src="recursos/tailings-mine.js" defer></script>
+<script src="recursos/tailings-lab.js" defer></script>
 <link rel="canonical" href="https://ddev1822.github.io/DDev1822/tailingslab.html">
 <link rel="alternate" hreflang="es" href="https://ddev1822.github.io/DDev1822/tailingslab.html">
 <link rel="alternate" hreflang="en" href="https://ddev1822.github.io/DDev1822/en/tailingslab.html">
@@ -41,7 +45,8 @@
           <h1>DS TailingsLab<span>.</span></h1>
           <h2>¿Qué mezcla de mineral deja espacio para la obra de cierre?</h2>
           <p>Desarrollé un simulador que combina 21 mezclas de dos acopios con dos rutas para transportar el material de cobertura. Evalúa 42 planes semanales y descarta los que exceden el límite de agua fresca o la capacidad del depósito de relaves.</p>
-          <div class="tl-actions"><a class="primary" href="#escenarios">Comparar escenarios <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+          <div class="tl-actions"><a class="primary" href="#simulador">Probar simulador <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+            <a class="tl-more" href="#escenarios">Comparar escenarios <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
             <span>Piloto conceptual con datos sintéticos</span></div>
         </div>
         <figure>
@@ -51,6 +56,116 @@
           </a>
           <figcaption>Vista de la mina con acceso directo a la obra de cierre.</figcaption>
         </figure>
+      </div>
+    </section>
+    <section id="simulador" aria-labelledby="lab-title">
+      <div class="wrap">
+        <noscript><p>Activa JavaScript para usar el simulador o consulta los escenarios de abajo.</p></noscript>
+        <div id="lab-interactive" hidden>
+          <div class="lab-heading">
+            <div>
+              <p class="meta">DS TailingsLab · Datos sintéticos</p>
+              <h2 id="lab-title">Simulador de mezcla y cierre</h2>
+            </div>
+            <button type="button" id="lab-reset">Reiniciar ↺</button>
+          </div>
+          <p class="lab-instruction">Combina dos acopios para procesar 100.000 t en una semana. Prueba otra ruta para la cobertura y comprueba si alcanza el espacio para los relaves.</p>
+          <div class="lab-dashboard">
+            <div class="lab-controls">
+              <div class="lab-slider">
+          <label for="lab-mix">Mezcla de acopios</label><output id="lab-mix-out" for="lab-mix"></output>
+          <input type="range" id="lab-mix" min="0" max="100" step="5" value="40">
+        </div>
+              <div class="lab-route" role="group" aria-labelledby="lab-route-label">
+                <b id="lab-route-label">Ruta de la cobertura</b>
+                <div>
+                  <input class="sr" type="radio" name="lab-route" id="lab-rehandle" checked>
+                  <label for="lab-rehandle">Remanejo</label>
+                  <input class="sr" type="radio" name="lab-route" id="lab-direct">
+                  <label for="lab-direct">Acceso directo</label>
+                </div>
+                <p id="lab-route-hint"></p>
+              </div>
+              <div class="lab-slider">
+          <label for="lab-capacity">Capacidad bruta</label><output id="lab-capacity-out" for="lab-capacity"></output>
+          <input type="range" id="lab-capacity" min="58000" max="74000" step="500" value="68000">
+        </div>
+              <div class="lab-slider">
+          <label for="lab-water">Agua fresca máxima</label><output id="lab-water-out" for="lab-water"></output>
+          <input type="range" id="lab-water" min="24000" max="40000" step="500" value="34000">
+        </div>
+              <div class="lab-slider">
+          <label for="lab-rate">Tasa real anual</label><output id="lab-rate-out" for="lab-rate"></output>
+          <input type="range" id="lab-rate" min="0" max="20" step="1" value="10">
+        </div>
+            </div>
+            <div class="lab-view">
+              <div class="lab-view-head">
+                <strong id="lab-status" role="status"></strong>
+                <div>
+                  <button id="lab-left" type="button" aria-label="Girar mina a la izquierda">↶</button>
+                  <button id="lab-right" type="button" aria-label="Girar mina a la derecha">↷</button>
+                </div>
+              </div>
+              <canvas id="lab-mine" role="img" aria-label="Vista esquemática de la mezcla y la ruta seleccionadas, sin escala"></canvas>
+              <div class="lab-balances">
+                <div class="lab-metric" id="lab-storage">
+          <div><b>Relaves</b><span></span></div>
+          <div class="lab-gauge" aria-hidden="true"><i></i></div><small></small>
+        </div>
+                <div class="lab-metric" id="lab-fresh">
+          <div><b>Agua fresca</b><span></span></div>
+          <div class="lab-gauge" aria-hidden="true"><i></i></div><small></small>
+        </div>
+              </div>
+            </div>
+            <div class="lab-result">
+              <div>
+                <p class="meta">Tu selección</p>
+                <strong id="lab-selection"></strong>
+                <span id="lab-current"></span>
+              </div>
+              <div aria-live="polite" aria-atomic="true">
+                <p class="meta" id="lab-feasible"></p>
+                <strong id="lab-winner"></strong>
+                <span id="lab-net"></span>
+              </div>
+              <button id="lab-use" type="button" class="primary">Usar mejor plan <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></button>
+            </div>
+          </div>
+          <p class="lab-note" id="lab-note"></p>
+          <div class="lab-bottom">
+            <details id="lab-options">
+              <summary>Comparar los 42 planes</summary>
+              <div class="lab-plot">
+                <h3>Valor frente al plan base (US$)</h3>
+                <div class="lab-legend">
+                  <span>● Acceso directo</span><span>◆ Remanejo</span>
+                  <span>× Descartado</span><span>◎ Tu selección</span>
+                </div>
+                <svg id="lab-chart" role="img" aria-label="Comparación de planes por aporte de A. Datos en la tabla siguiente."></svg>
+                <p>Aporte del acopio A (%)</p>
+              </div>
+              <div class="lab-list">
+                <table>
+                  <caption>Selecciona una mezcla para verla en la mina. Las cifras son diferencias frente a la base.</caption>
+                  <thead><tr><th scope="col">Acopio A</th><th scope="col">Ruta</th>
+                  <th scope="col">Estado</th><th scope="col">Δ US$</th></tr></thead>
+                  <tbody id="lab-rows"></tbody>
+                </table>
+              </div>
+            </details>
+            <button type="button" id="lab-csv">Descargar CSV <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></button>
+          </div>
+          <details id="lab-review">
+            <summary>Revisión técnica</summary>
+            <div class="lab-review-grid">
+              <div><h3>Tu selección</h3><dl id="lab-selected-review"></dl></div>
+              <div><h3>Mejor plan viable</h3><dl id="lab-best-review"></dl></div>
+            </div>
+            <p class="lab-note">El valor del plan es el margen de planta menos el costo de cierre que cambia con la ruta, a valor presente. Se compara con la base antes de redondear. Solo para fines educativos.</p>
+          </details>
+        </div>
       </div>
     </section>
     <section class="wrap tl-grid" id="escenarios" aria-labelledby="tl-compare">
